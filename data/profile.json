@@ -5,7 +5,7 @@
   "initials": "DS",
   "role": "Energy Science & Engineering",
   "eyebrow": "Energy Science & Engineering",
-  "headline": "Nuclear energy, reactor systems and sustainable power.",
+  "headline": "Energy systems, sustainable technologies and engineering applications.",
   "location": "Bangladesh",
   "email": "dilshadsultana660@gmail.com",
   "linkedIn": "https://www.linkedin.com/in/dilshad-sultana",
@@ -15,9 +15,9 @@
   "cvUrl": "https://drive.google.com/file/d/1wCIHfdJ2sSFqutYLYGP2WC22HcFRT-30/view?usp=drive_link",
   "previousPortfolio": "https://sites.google.com/stud.kuet.ac.bd/dilshadacademicportfolio/home",
   "availability": "Interested in fully funded graduate research opportunities · 2027",
-  "aboutLead": "Energy engineering graduate developing a research focus in nuclear systems and advanced energy technologies.",
+  "aboutLead": "Energy Science and Engineering graduate with academic work across sustainable fuels, renewable energy, thermal systems and engineering analysis.",
   "about": [
-    "I graduated in Energy Science and Engineering from Khulna University of Engineering & Technology (KUET). My current graduate-research interest is small modular reactors (SMRs), with broader interests in reactor systems, nuclear safety analysis and hybrid energy systems. My project work includes computational modelling, PCTRAN transient studies, OpenMC benchmark analysis and experimental solar-energy applications."
+    "I graduated in Energy Science and Engineering from Khulna University of Engineering & Technology (KUET). My undergraduate work spans biodiesel production from blended jojoba and sesbania oils, solar-powered portable energy storage, building-energy simulation, thermal and power-system analysis, and engineering design. I use laboratory experimentation, computational modelling and data analysis to examine practical energy and sustainability challenges."
   ],
   "stats": [
     {
@@ -25,12 +25,13 @@
       "label": "B.Sc. graduate · KUET"
     },
     {
-      "value": "Nuclear energy",
-      "label": "Primary graduate research direction"
+      "value": "Energy systems",
+      "label": "Core academic discipline"
     },
     {
-      "value": "SMRs",
-      "label": "Current research interest"
+      "value": "Applied engineering",
+      "label": "Experimental & computational work"
     }
-  ]
+  ],
+  "heroDescription": "Academic work across renewable energy, sustainable fuels, thermal systems, energy efficiency and computational modelling."
 }
