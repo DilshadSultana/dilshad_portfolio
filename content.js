@@ -10,9 +10,9 @@ window.PORTFOLIO_DATA = {
   "initials": "DS",
   "role": "Energy Science & Engineering",
   "eyebrow": "Energy Science & Engineering",
-  "headline": "Nuclear energy, reactor systems and sustainable power.",
+  "headline": "Energy systems, sustainable technologies and engineering applications.",
   "location": "Bangladesh",
-  "email": "dilshadsultana6660@gmail.com",
+  "email": "dilshadsultana660@gmail.com",
   "linkedIn": "https://www.linkedin.com/in/dilshad-sultana",
   "github": "https://github.com/DilshadSultana",
   "googleScholar": "https://scholar.google.com/citations?user=ocbWXioAAAAJ&hl=en",
@@ -20,9 +20,9 @@ window.PORTFOLIO_DATA = {
   "cvUrl": "https://drive.google.com/file/d/1wCIHfdJ2sSFqutYLYGP2WC22HcFRT-30/view?usp=drive_link",
   "previousPortfolio": "https://sites.google.com/stud.kuet.ac.bd/dilshadacademicportfolio/home",
   "availability": "Interested in fully funded graduate research opportunities · 2027",
-  "aboutLead": "Energy engineering graduate developing a research focus in nuclear systems and advanced energy technologies.",
+  "aboutLead": "Energy Science and Engineering graduate with academic work across sustainable fuels, renewable energy, thermal systems and engineering analysis.",
   "about": [
-    "I graduated in Energy Science and Engineering from Khulna University of Engineering & Technology (KUET). My current graduate-research interest is small modular reactors (SMRs), with broader interests in reactor systems, nuclear safety analysis and hybrid energy systems. My project work includes computational modelling, PCTRAN transient studies, OpenMC benchmark analysis and experimental solar-energy applications."
+    "I graduated in Energy Science and Engineering from Khulna University of Engineering & Technology (KUET). My undergraduate work spans biodiesel production from blended jojoba and sesbania oils, solar-powered portable energy storage, building-energy simulation, thermal and power-system analysis, and engineering design. I use laboratory experimentation, computational modelling and data analysis to examine practical energy and sustainability challenges."
   ],
   "stats": [
     {
@@ -30,12 +30,12 @@ window.PORTFOLIO_DATA = {
       "label": "B.Sc. graduate · KUET"
     },
     {
-      "value": "Nuclear energy",
-      "label": "Primary graduate research direction"
+      "value": "Energy systems",
+      "label": "Core academic discipline"
     },
     {
-      "value": "SMRs",
-      "label": "Current research interest"
+      "value": "Applied engineering",
+      "label": "Experimental & computational work"
     }
   ],
   "education": {
@@ -54,7 +54,6 @@ window.PORTFOLIO_DATA = {
       "Solar Thermal Engineering",
       "Solar Photovoltaic Systems",
       "Power Plant Engineering",
-      "Nuclear Power Engineering",
       "Bio and Wind Energy Engineering",
       "Fluid Mechanics",
       "Thermo-Fluid Devices",
@@ -71,24 +70,24 @@ window.PORTFOLIO_DATA = {
   },
   "interests": [
     {
-      "name": "Nuclear Energy and Small Modular Reactors",
-      "detail": "SMR system performance, reactor-physics modelling, reactor safety and transient analysis. Current primary graduate-research direction."
+      "name": "Renewable Energy and Energy Storage",
+      "detail": "Solar photovoltaic applications, battery-based storage, hybrid energy systems and evaluation of energy performance."
     },
     {
-      "name": "Hybrid Energy Systems and Renewable Integration",
-      "detail": "System-level integration of nuclear and renewable generation, energy storage and flexible power systems."
+      "name": "Sustainable Fuels and Bioenergy",
+      "detail": "Biodiesel production from non-edible feedstocks, fuel processing, characterization and process-variable assessment."
     },
     {
-      "name": "Reactor Modelling and Computational Analysis",
-      "detail": "Monte Carlo neutron transport, point kinetics, fuel-pin thermal modelling and simulation-based system studies."
+      "name": "Building Energy Performance and Efficiency",
+      "detail": "Building-energy simulation, glazing performance, solar heat gains, cooling demand and energy-efficient design."
     },
     {
-      "name": "Solar Energy and Experimental Applications",
-      "detail": "Photovoltaic systems, portable energy storage, prototype development and experimental performance evaluation."
+      "name": "Thermal and Power Systems",
+      "detail": "Thermodynamics, heat transfer, power generation, energy conversion and system-level performance analysis."
     },
     {
-      "name": "Biofuels and Sustainable Fuel Conversion",
-      "detail": "Biodiesel production from non-edible feedstocks, process variables and fuel-property characterization."
+      "name": "Computational Modelling and Engineering Analysis",
+      "detail": "Python, MATLAB/Simulink, engineering simulation, data analysis and visualization to assess engineering systems."
     }
   ],
   "projects": [
@@ -111,9 +110,7 @@ window.PORTFOLIO_DATA = {
       ],
       "visual": "molecule",
       "image": "assets/uploads/hope presentation.png",
-      "link": "https://drive.google.com/file/d/1HElguLW-rxCVISLeU7H30RbjL2cLwwzs/view?usp=drive_link",
-      "id": "project-1",
-      "number": "01"
+      "link": "https://drive.google.com/file/d/1HElguLW-rxCVISLeU7H30RbjL2cLwwzs/view?usp=drive_link"
     },
     {
       "title": "Portable solar-powered power bank",
@@ -133,9 +130,7 @@ window.PORTFOLIO_DATA = {
       ],
       "visual": "solar",
       "image": "assets/uploads/WhatsApp Image 2026-11-01 at 00.44.10.jpeg",
-      "link": "https://drive.google.com/file/d/1CnayAWij0qFlt9JujGj-s9NX2_Z9PZTO/view?usp=drive_link",
-      "id": "project-2",
-      "number": "02"
+      "link": "https://drive.google.com/file/d/1CnayAWij0qFlt9JujGj-s9NX2_Z9PZTO/view?usp=drive_link"
     },
     {
       "title": "Thermal Performance Assessment of Aerogel-Integrated Glazing for Reduced Solar Heat Gain",
@@ -156,9 +151,7 @@ window.PORTFOLIO_DATA = {
       "image": "assets/uploads/Screenshot 2026-11-01 001246.png",
       "link": "https://drive.google.com/file/d/1HZkLVJSejqUNIUc67azmPmiNz2j3vScn/view?usp=drive_link",
       "summary": "Compared simulated solar gains and cooling-energy results for single, double and aerogel-integrated glazing in a building-energy coursework study.",
-      "outcome": "Prepared comparative plots from supplied numerical values. The underlying DesignBuilder project files are not included in this repository, so the figures are not independently reproducible from the source model here.",
-      "id": "project-3",
-      "number": "03"
+      "outcome": "Prepared comparative plots from supplied numerical values. The underlying DesignBuilder project files are not included in this repository, so the figures are not independently reproducible from the source model here."
     },
     {
       "title": "Recuperative Rankine Cycle Analysis",
@@ -179,31 +172,7 @@ window.PORTFOLIO_DATA = {
       ],
       "visual": "cycle",
       "image": "assets/uploads/Screenshot 2026-09-07 224225.png",
-      "link": "https://drive.google.com/file/d/1_4CZL1O2CLvT1tYv-bUiv1IL83juDs8W/view?usp=drive_link",
-      "id": "project-4",
-      "number": "04"
-    },
-    {
-      "title": "VVER-1200 LOCA and Station Blackout Scenarios",
-      "kind": "Simulation",
-      "topic": "Power generation",
-      "year": "2025",
-      "featured": true,
-      "summary": "Group coursework comparing selected hot-leg and cold-leg LOCA cases under station blackout conditions using the PCTRAN VVER-1200 simulator.",
-      "approach": "Compared two break sizes and two break locations over the reported 300 s simulation period, using the group's PCTRAN outputs and post-processed results.",
-      "outcome": "The group report records differences in fuel and cladding temperatures and reported core-melt onset across the four cases. Results are limited to the stated PCTRAN scenarios and have not been independently validated.",
-      "metric": "PCTRAN VVER-1200",
-      "metricLabel": "Group coursework · ESE 4214",
-      "tools": [
-        "PCTRAN",
-        "Transient analysis",
-        "Nuclear power engineering"
-      ],
-      "visual": "cycle",
-      "image": "assets/uploads/Screenshot 2026-09-07 223507.png",
-      "link": "https://drive.google.com/file/d/1ee5vVQWknkEaee385iCddmZuC2j6Rpe2/view?usp=drive_link",
-      "id": "project-5",
-      "number": "05"
+      "link": "https://drive.google.com/file/d/1_4CZL1O2CLvT1tYv-bUiv1IL83juDs8W/view?usp=drive_link"
     },
     {
       "title": "Heat- and smoke-sensor fire alarm prototype",
@@ -223,9 +192,7 @@ window.PORTFOLIO_DATA = {
       ],
       "visual": "circuit",
       "image": "assets/uploads/WhatsApp Image 2026-11-01 at 00.20.30.jpeg",
-      "link": "https://drive.google.com/file/d/1f_BAmnVzI_I-Tv3uyS3zT1YBEdP33us7/view?usp=drive_link",
-      "id": "project-6",
-      "number": "06"
+      "link": "https://drive.google.com/file/d/1f_BAmnVzI_I-Tv3uyS3zT1YBEdP33us7/view?usp=drive_link"
     },
     {
       "title": "Solar cell and photovoltaic panel simulation",
@@ -245,9 +212,7 @@ window.PORTFOLIO_DATA = {
       ],
       "visual": "solar",
       "image": "assets/uploads/WhatsApp Image 2026-11-01 at 00.29.38.jpeg",
-      "link": "https://drive.google.com/file/d/1YKPukSTxG_kav0MNCwfrORmRPawz22_E/view?usp=drive_link",
-      "id": "project-7",
-      "number": "07"
+      "link": "https://drive.google.com/file/d/1YKPukSTxG_kav0MNCwfrORmRPawz22_E/view?usp=drive_link"
     },
     {
       "title": "PLC- Ladder Diagram Logic using LOGO Software",
@@ -267,9 +232,7 @@ window.PORTFOLIO_DATA = {
       ],
       "visual": "circuit",
       "image": "assets/uploads/Screenshot 2026-09-08 122718.png",
-      "link": "https://drive.google.com/file/d/1cHbsLV0hk68Q4SbtC0jrAEmrdI6VyBrv/view?usp=drive_link",
-      "id": "project-8",
-      "number": "08"
+      "link": "https://drive.google.com/file/d/1cHbsLV0hk68Q4SbtC0jrAEmrdI6VyBrv/view?usp=drive_link"
     }
   ],
   "publications": [
@@ -349,12 +312,6 @@ window.PORTFOLIO_DATA = {
     },
     {
       "name": "Industrial visits",
-      "source": "Atomic Energy Research Establishment",
-      "year": "2026",
-      "detail": "Site visits"
-    },
-    {
-      "name": "Industrial visits",
       "source": " HAMKO and Abdullah Battery Company Limited",
       "year": "2024",
       "detail": "Site Visit"
@@ -365,7 +322,6 @@ window.PORTFOLIO_DATA = {
       "group": "Simulation & energy systems",
       "items": [
         "DesignBuilder (EnergyPlus)",
-        "PCTRAN",
         "ANSYS Workbench",
         "EES",
         "ASPEN HYSYS",
@@ -426,5 +382,6 @@ window.PORTFOLIO_DATA = {
       "detail": "Energy department admission-stall posters and street-painting activities",
       "year": "2022"
     }
-  ]
+  ],
+  "heroDescription": "Academic work across renewable energy, sustainable fuels, thermal systems, energy efficiency and computational modelling."
 };
