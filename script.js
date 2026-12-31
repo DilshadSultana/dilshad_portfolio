@@ -19,7 +19,7 @@
   fill('hero-role',d.role); const portrait=$('hero-portrait'); if(portrait && safeUrl(d.heroImage)) portrait.src=safeUrl(d.heroImage);
   $('about-copy').innerHTML=d.about.map(p=>`<p>${esc(p)}</p>`).join('');
   $('stats-grid').innerHTML=d.stats.map(s=>`<div class="stat"><strong>${esc(s.value)}</strong><span>${esc(s.label)}</span></div>`).join('');
-  $('course-grid').innerHTML=d.education.courses.map(s=>`<span>${esc(s)}</span>`).join('');
+  if($('course-grid')) $('course-grid').innerHTML=d.education.courses.map(s=>`<span>${esc(s)}</span>`).join('');
   const interestsList=$('interests-list'); if(interestsList) interestsList.innerHTML=d.interests.map((s,i)=>`<a class="interest-row" href="#projects"><span class="interest-number">0${i+1}</span><h3>${esc(s.name)}</h3><p>${esc(s.detail)}</p><span class="interest-arrow" aria-hidden="true">↗</span></a>`).join('');
   const filters=[
     {key:'All work', label:ui('filterAll','All work')},
@@ -50,19 +50,21 @@
     if(typeof dialog.showModal==='function')dialog.showModal(); else dialog.setAttribute('open','');
     document.body.classList.add('dialog-open');
   }
-  renderProjects();
-  $('project-filters').addEventListener('click', e => {const b=e.target.closest('[data-filter]'); if(!b)return; selectedFilter=b.dataset.filter; renderProjects();});
-  $('project-grid').addEventListener('click',e=>{const b=e.target.closest('[data-project-id]');if(b)openProject(b.dataset.projectId);});
-  const dialog=$('project-dialog');
-  const closeDialog=()=>{dialog.close?.();dialog.removeAttribute('open');document.body.classList.remove('dialog-open');};
-  $('dialog-close').addEventListener('click',closeDialog);
-  dialog.addEventListener('click',e=>{if(e.target===dialog)closeDialog();});
-  dialog.addEventListener('close',()=>document.body.classList.remove('dialog-open'));
-  $('publication-list').innerHTML=d.publications.map((p,i)=>`<article class="publication-row"><div class="publication-num">0${i+1}</div><div><p class="publication-type">${esc(p.type)} · ${esc(p.year)}</p><h3>${esc(p.title)}</h3><p class="publication-note">${esc(p.note)}</p>${safeUrl(p.link)?`<a class="publication-resource" href="${safeUrl(p.link)}" target="_blank" rel="noopener noreferrer">${esc(ui('publicationView','View document ↗'))}</a>`:''}</div><span class="status-pill">${esc(p.status)}</span></article>`).join('');
-  $('experience-list').innerHTML=d.experience.map(x=>`<article class="experience-item"><div class="experience-year">${esc(x.year)}</div><h3>${esc(x.role)}</h3><strong>${esc(x.place)}</strong><p>${esc(x.description)}</p></article>`).join('');
-  $('training-list').innerHTML=d.training.map(x=>`<article class="training-item"><span>${esc(x.year)} · ${esc(x.detail)}</span><h3>${esc(x.name)}</h3><p>${esc(x.source)}</p></article>`).join('');
-  $('skills-grid').innerHTML=d.skills.map((x,i)=>`<div class="skill-group"><span>0${i+1} / ${esc(x.group)}</span><h3>${esc(x.group)}</h3><div class="skill-pills">${x.items.map(s=>`<span>${esc(s)}</span>`).join('')}</div></div>`).join('');
-  $('recognition-grid').innerHTML=d.recognition.map((x,i)=>`<div class="recognition-card"><span class="recognition-num">0${i+1} <i>✳</i></span><h3>${esc(x.title)}</h3><p>${esc(x.detail)}</p><span class="recognition-year">${esc(x.year)}</span></div>`).join('');
+  if($('project-filters')) {
+    renderProjects();
+    $('project-filters').addEventListener('click', e => {const b=e.target.closest('[data-filter]'); if(!b)return; selectedFilter=b.dataset.filter; renderProjects();});
+    $('project-grid').addEventListener('click',e=>{const b=e.target.closest('[data-project-id]');if(b)openProject(b.dataset.projectId);});
+    const dialog=$('project-dialog');
+    const closeDialog=()=>{dialog.close?.();dialog.removeAttribute('open');document.body.classList.remove('dialog-open');};
+    $('dialog-close').addEventListener('click',closeDialog);
+    dialog.addEventListener('click',e=>{if(e.target===dialog)closeDialog();});
+    dialog.addEventListener('close',()=>document.body.classList.remove('dialog-open'));
+  }
+  if($('publication-list')) $('publication-list').innerHTML=d.publications.map((p,i)=>`<article class="publication-row"><div class="publication-num">0${i+1}</div><div><p class="publication-type">${esc(p.type)} · ${esc(p.year)}</p><h3>${esc(p.title)}</h3><p class="publication-note">${esc(p.note)}</p>${safeUrl(p.link)?`<a class="publication-resource" href="${safeUrl(p.link)}" target="_blank" rel="noopener noreferrer">${esc(ui('publicationView','View document ↗'))}</a>`:''}</div><span class="status-pill">${esc(p.status)}</span></article>`).join('');
+  if($('experience-list')) $('experience-list').innerHTML=d.experience.map(x=>`<article class="experience-item"><div class="experience-year">${esc(x.year)}</div><h3>${esc(x.role)}</h3><strong>${esc(x.place)}</strong><p>${esc(x.description)}</p></article>`).join('');
+  if($('training-list')) $('training-list').innerHTML=d.training.map(x=>`<article class="training-item"><span>${esc(x.year)} · ${esc(x.detail)}</span><h3>${esc(x.name)}</h3><p>${esc(x.source)}</p></article>`).join('');
+  if($('skills-grid')) $('skills-grid').innerHTML=d.skills.map((x,i)=>`<div class="skill-group"><span>0${i+1} / ${esc(x.group)}</span><h3>${esc(x.group)}</h3><div class="skill-pills">${x.items.map(s=>`<span>${esc(s)}</span>`).join('')}</div></div>`).join('');
+  if($('recognition-grid')) $('recognition-grid').innerHTML=d.recognition.map((x,i)=>`<div class="recognition-card"><span class="recognition-num">0${i+1} <i>✳</i></span><h3>${esc(x.title)}</h3><p>${esc(x.detail)}</p><span class="recognition-year">${esc(x.year)}</span></div>`).join('');
 
 const links = [
   { label: ui('linkEmail', 'Email'), url: d.email ? `mailto:${d.email}` : '' },

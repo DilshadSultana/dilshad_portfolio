@@ -3,12 +3,12 @@
     "home": [
       {
         "key": "navHome",
-        "selector": ".site-nav a[href=\"#top\"]",
+        "selector": ".site-nav a[href=\"index.html#top\"]",
         "mode": "whole"
       },
       {
         "key": "navAbout",
-        "selector": ".site-nav a[href=\"#about\"]",
+        "selector": ".site-nav a[href=\"index.html#about\"]",
         "mode": "whole"
       },
       {
@@ -18,37 +18,37 @@
       },
       {
         "key": "navPublications",
-        "selector": ".site-nav a[href=\"#publications\"]",
+        "selector": ".site-nav a[href=\"publications.html\"]",
         "mode": "whole"
       },
       {
         "key": "navProjects",
-        "selector": ".site-nav a[href=\"#projects\"]",
+        "selector": ".site-nav a[href=\"projects.html\"]",
         "mode": "whole"
       },
       {
         "key": "navExperience",
-        "selector": ".site-nav a[href=\"#experience\"]",
+        "selector": ".site-nav a[href=\"experience.html\"]",
         "mode": "whole"
       },
       {
         "key": "navEducation",
-        "selector": ".site-nav a[href=\"#education\"]",
+        "selector": ".site-nav a[href=\"education.html\"]",
         "mode": "whole"
       },
       {
         "key": "navSkills",
-        "selector": ".site-nav a[href=\"#skills\"]",
+        "selector": ".site-nav a[href=\"skills.html\"]",
         "mode": "whole"
       },
       {
         "key": "navAchievements",
-        "selector": ".site-nav a[href=\"#recognition\"]",
+        "selector": ".site-nav a[href=\"achievements.html\"]",
         "mode": "whole"
       },
       {
         "key": "navContact",
-        "selector": ".site-nav a[href=\"#contact\"]",
+        "selector": ".site-nav a[href=\"index.html#contact\"]",
         "mode": "whole"
       },
       {
