@@ -14,7 +14,7 @@
       if(section==='education'){
         const e=d.education;$('education-degree').textContent=e.degree;$('education-school').textContent=e.school;
         $('education-period').textContent=e.period;
-        $('academic-record-grid').innerHTML=e.academicRecord.map((item,index)=>'<article class="academic-record-item"><span>'+esc(item.label)+'</span><strong>'+esc(item.value)+'</strong>'+(item.note?'<p>'+esc(item.note)+'</p>':'')+'</article>').join('');
+        $('academic-record-grid').innerHTML=e.academicRecord.map(item=>'<article class="academic-record-item"><span>'+(item.label==='Average CGPA — last two years'?'Average CGPA — <em class="record-highlight">last two years (80 credits)</em>':esc(item.label))+'</span><strong>'+esc(item.value)+'</strong></article>').join('');
         $('academic-results-body').innerHTML=e.academicTerms.map(item=>'<tr><td>'+esc(item.term)+'</td><td>'+esc(item.examYear)+'</td><td>'+esc(item.point)+'</td></tr>').join('');
         $('course-group-grid').innerHTML=e.courseGroups.map((group,index)=>'<article class="course-group"><div class="course-group-index">0'+(index+1)+' /</div><h3>'+esc(group.category)+'</h3><ul>'+group.courses.map(course=>'<li>'+esc(course)+'</li>').join('')+'</ul></article>').join('');
         $('interests-list').innerHTML=interestItems.map((item,index)=>`<a class="interest-row" href="index.html#projects"><span class="interest-number">0${index+1}</span><h3>${esc(item.name)}</h3><p>${esc(item.detail)}</p><span class="interest-arrow" aria-hidden="true">↗</span></a>`).join('');
