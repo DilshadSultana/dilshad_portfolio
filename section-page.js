@@ -3,7 +3,7 @@
   const section = document.body.dataset.section;
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const safeUrl = value => {const x=String(value||'').trim();return /^(https?:\\/\\/|mailto:|\\.\\/|\\/|assets\\/)/i.test(x)?esc(x):'';};
+  const safeUrl = value => {const x=String(value||'').trim();return /^(https?:\/\/|mailto:|\\.\/|\/|assets\/)/i.test(x)?esc(x):'';};
   const pageFiles = {education:['education'],projects:['projects'],publications:['publications'],experience:['experience','training'],skills:['skills'],recognition:['recognition']};
   async function json(path){const r=await fetch('data/'+path+'.json',{cache:'no-cache'});if(!r.ok)throw new Error(path+' data unavailable');return r.json();}
   async function load(){
