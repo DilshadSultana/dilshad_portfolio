@@ -1,5 +1,5 @@
 {
-  "degree": "B.Sc. (Engineering) in Energy Science and Engineering",
+  "degree": "Energy Science and Engineering",
   "school": "Khulna University of Engineering & Technology (KUET)",
   "period": "March 2022 – August 2026",
   "cgpa": "3.27 / 4.00",
@@ -98,76 +98,44 @@
   ],
   "academicTerms": [
     {
-      "session": "2020–2021",
-      "year": "First",
-      "term": "First",
-      "registeredCredits": "20.50",
-      "earnedCredits": "20.50",
-      "tgpa": "3.25",
-      "cgpa": "3.25"
+      "term": "1st Year - 1st Term",
+      "examYear": "2022",
+      "point": "3.25"
     },
     {
-      "session": "2020–2021",
-      "year": "First",
-      "term": "Second",
-      "registeredCredits": "20.75",
-      "earnedCredits": "17.75",
-      "tgpa": "3.00",
-      "cgpa": "3.13"
+      "term": "1st Year - 2nd Term",
+      "examYear": "2022",
+      "point": "3.00"
     },
     {
-      "session": "2021–2022",
-      "year": "Second",
-      "term": "First",
-      "registeredCredits": "19.75",
-      "earnedCredits": "19.75",
-      "tgpa": "2.83",
-      "cgpa": "3.03"
+      "term": "2nd Year - 1st Term",
+      "examYear": "2023",
+      "point": "2.83"
     },
     {
-      "session": "2021–2022",
-      "year": "Second",
-      "term": "Second",
-      "registeredCredits": "19.00",
-      "earnedCredits": "19.00",
-      "tgpa": "2.99",
-      "cgpa": "3.02"
+      "term": "2nd Year - 2nd Term",
+      "examYear": "2023",
+      "point": "2.99"
     },
     {
-      "session": "2022–2023",
-      "year": "Third",
-      "term": "First",
-      "registeredCredits": "20.50",
-      "earnedCredits": "20.50",
-      "tgpa": "3.35",
-      "cgpa": "3.09"
+      "term": "3rd Year - 1st Term",
+      "examYear": "2024",
+      "point": "3.35"
     },
     {
-      "session": "2022–2023",
-      "year": "Third",
-      "term": "Second",
-      "registeredCredits": "20.50",
-      "earnedCredits": "20.50",
-      "tgpa": "3.39",
-      "cgpa": "3.14"
+      "term": "3rd Year - 2nd Term",
+      "examYear": "2025",
+      "point": "3.39"
     },
     {
-      "session": "2023–2024",
-      "year": "Fourth",
-      "term": "First",
-      "registeredCredits": "19.50",
-      "earnedCredits": "18.00",
-      "tgpa": "3.69",
-      "cgpa": "3.20"
+      "term": "4th Year - 1st Term",
+      "examYear": "2025",
+      "point": "3.69"
     },
     {
-      "session": "2023–2024",
-      "year": "Fourth",
-      "term": "Second",
-      "registeredCredits": "19.50",
-      "earnedCredits": "21.00",
-      "tgpa": "3.69",
-      "cgpa": "3.27"
+      "term": "4th Year - 2nd Term",
+      "examYear": "2026",
+      "point": "3.69"
     }
   ]
 }
