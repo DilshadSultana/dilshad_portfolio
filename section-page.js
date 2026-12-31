@@ -15,7 +15,7 @@
         const e=d.education;$('education-degree').textContent=e.degree;$('education-school').textContent=e.school;
         $('education-period').textContent=e.period;$('education-cgpa').textContent=e.cgpa;$('education-recent').textContent=e.recentGpa;
         $('course-grid').innerHTML=e.courses.map(x=>'<span>'+esc(x)+'</span>').join('');
-        $('interests-list').innerHTML=interestItems.map((item,index)=>`<article class="interest-row"><span class="interest-number">0${index+1}</span><h3>${esc(item.name)}</h3><p>${esc(item.detail)}</p></article>`).join('');
+        $('interests-list').innerHTML=interestItems.map((item,index)=>`<a class="interest-row" href="index.html#projects"><span class="interest-number">0${index+1}</span><h3>${esc(item.name)}</h3><p>${esc(item.detail)}</p><span class="interest-arrow" aria-hidden="true">↗</span></a>`).join('');
       }
       if(section==='publications'){
         $('publication-list').innerHTML=d.publications.map((p,i)=>'<article class="publication-row"><div class="publication-num">0'+(i+1)+'</div><div><p class="publication-type">'+esc(p.type)+' · '+esc(p.year)+'</p><h3>'+esc(p.title)+'</h3><p class="publication-note">'+esc(p.note)+'</p>'+(safeUrl(p.link)?'<a class="publication-resource" href="'+safeUrl(p.link)+'" target="_blank" rel="noopener noreferrer">View document ↗</a>':'')+'</div><span class="status-pill">'+esc(p.status)+'</span></article>').join('');
