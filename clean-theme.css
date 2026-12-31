@@ -120,3 +120,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent)}
 .academic-results-table td:nth-child(3),.academic-results-table th:nth-child(3){text-align:center;width:25%;}
 .academic-results-table tbody tr:nth-child(even){background:transparent;}
 .academic-results-table tbody tr:last-child td{font-weight:400;color:#43554b;}
+
+/* Final section-heading scale and CGPA emphasis */
+.foundation-heading .section-eyebrow,.coursework-section .section-eyebrow,.interests-section .section-eyebrow{font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.85rem,3vw,2.8rem);font-weight:600;line-height:1.08;letter-spacing:-.045em;text-transform:none;}
+.record-highlight{color:#c0392b;font-style:normal;}
