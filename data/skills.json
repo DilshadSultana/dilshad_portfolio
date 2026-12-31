@@ -1,44 +1,192 @@
 [
   {
-    "group": "Simulation & energy systems",
+    "group": "Programming and Scientific Computing",
     "items": [
-      "DesignBuilder (EnergyPlus)",
-      "ANSYS Workbench",
-      "EES",
-      "ASPEN HYSYS",
-      "Simulink",
-      "Homer"
+      {
+        "name": "Python",
+        "logo": "python.svg"
+      },
+      {
+        "name": "MATLAB",
+        "logo": "matlab.svg"
+      },
+      {
+        "name": "NumPy",
+        "logo": "numpy.svg"
+      },
+      {
+        "name": "Pandas",
+        "logo": "pandas.svg"
+      },
+      {
+        "name": "Matplotlib",
+        "logo": "matplotlib.svg"
+      },
+      {
+        "name": "Google Colab",
+        "logo": "local:colab.svg"
+      }
     ]
   },
   {
-    "group": "Programming & analysis",
+    "group": "Nuclear Engineering and Simulation",
     "items": [
-      "Python",
-      "Google Colab",
-      "MATLAB",
-      "Microsoft Excel"
+      {
+        "name": "OpenMC",
+        "logo": "openmc.svg"
+      },
+      {
+        "name": "OpenFOAM",
+        "logo": "openfoam.svg"
+      },
+      {
+        "name": "ANSYS Workbench",
+        "logo": "ansys.svg"
+      },
+      {
+        "name": "PCTRAN",
+        "logo": "local:pctran.svg"
+      }
     ]
   },
   {
-    "group": "Design & prototyping",
+    "group": "Engineering Design and Modelling",
     "items": [
-      "SolidWorks",
-      "CAD",
-      "Arduino",
-      "Tinkercad",
-      "LOGO! Soft Comfort",
-      "Revit"
+      {
+        "name": "Aspen HYSYS",
+        "logo": "hysys.svg"
+      },
+      {
+        "name": "EES",
+        "logo": "ees.svg"
+      },
+      {
+        "name": "Arduino UNO",
+        "logo": "arduino.svg"
+      },
+      {
+        "name": "AutoCAD",
+        "logo": "autocad.svg"
+      },
+      {
+        "name": "DesignBuilder",
+        "logo": "designbuilder.svg"
+      },
+      {
+        "name": "EnergyPlus",
+        "logo": "energyplus.svg"
+      },
+      {
+        "name": "Revit",
+        "logo": "revit.svg"
+      },
+      {
+        "name": "Tinkercad",
+        "logo": "tinkercad.svg"
+      },
+      {
+        "name": "SOLIDWORKS",
+        "logo": "solidworks.svg"
+      },
+      {
+        "name": "Siemens LOGO! Soft Comfort",
+        "logo": "local:logo-soft.svg"
+      },
+      {
+        "name": "CAD",
+        "logo": "autocad.svg"
+      }
     ]
   },
   {
-    "group": "Research & communication",
+    "group": "Solar Energy and Applications",
     "items": [
-      "Technical writing",
-      "Research figures",
-      "Microsoft Office",
-      "LaTeX",
-      "Canva",
-      "draw.io"
+      {
+        "name": "HOMER Pro",
+        "logo": "homer.svg"
+      },
+      {
+        "name": "PVsyst",
+        "logo": "pvsyst.svg"
+      },
+      {
+        "name": "Simulink",
+        "logo": "simulink.svg"
+      }
+    ]
+  },
+  {
+    "group": "Research and Productivity Tools",
+    "items": [
+      {
+        "name": "draw.io",
+        "logo": "drawio.svg"
+      },
+      {
+        "name": "Microsoft Excel",
+        "logo": "excel.svg"
+      },
+      {
+        "name": "Microsoft Word",
+        "logo": "word.svg"
+      },
+      {
+        "name": "Microsoft PowerPoint",
+        "logo": "powerpoint.svg"
+      },
+      {
+        "name": "Canva",
+        "logo": "canva.svg"
+      },
+      {
+        "name": "Overleaf",
+        "logo": "overleaf.svg"
+      },
+      {
+        "name": "Technical writing",
+        "logo": "word.svg"
+      },
+      {
+        "name": "Research figures",
+        "logo": "matplotlib.svg"
+      },
+      {
+        "name": "Microsoft Office",
+        "logo": "word.svg"
+      }
+    ]
+  },
+  {
+    "group": "Development Environment",
+    "items": [
+      {
+        "name": "Visual Studio Code",
+        "logo": "vscode.svg"
+      },
+      {
+        "name": "Git",
+        "logo": "git.svg"
+      },
+      {
+        "name": "GitHub",
+        "logo": "github.svg"
+      },
+      {
+        "name": "Linux",
+        "logo": "linux.svg"
+      },
+      {
+        "name": "Ubuntu",
+        "logo": "ubuntu.svg"
+      },
+      {
+        "name": "Bash",
+        "logo": "bash.svg"
+      },
+      {
+        "name": "Conda",
+        "logo": "anaconda.svg"
+      }
     ]
   }
 ]
