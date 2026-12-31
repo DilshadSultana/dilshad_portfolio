@@ -1,30 +1,30 @@
 [
   {
-    "type": "Conference manuscript",
-    "status": "Submitted · under review ",
+    "type": "Conference paper",
+    "status": "Accepted for presentation",
     "title": "Production and Characterization of Biodiesel from Blended Simmondsia chinensis and Sesbania cannabina Oils",
-    "note": "Conference submission; not yet accepted or published.",
-    "year": "ICMIEE-2026"
+    "note": "Accepted for presentation at ICMIEE 2026. Acceptance does not imply publication in conference proceedings.",
+    "year": "2026"
   },
   {
-    "type": "Conference manuscript",
-    "status": "Submitted · under review",
+    "type": "Conference paper",
+    "status": "Accepted for presentation",
     "title": "Construction and Performance Evaluation of Solar-Powered Portable Power",
-    "note": "Conference submission; not yet accepted or published.",
-    "year": "ICMIEE-2026"
+    "note": "Accepted for presentation at ICMIEE 2026. Acceptance does not imply publication in conference proceedings.",
+    "year": "2026"
   },
   {
     "type": "Conference abstract",
-    "status": "Abstract submitted",
+    "status": "Submitted",
     "title": "Comparative Energy Assessment of Single, Double and Aerogel-Integrated Glazing for a Commercial Office Building in Dhaka Using DesignBuilder",
-    "note": "Abstract submitted for conference consideration; not yet accepted.",
-    "year": "iCSNBE 2027"
+    "note": "Submitted for iCSNBE 2027; acceptance has not been confirmed.",
+    "year": "2027"
   },
   {
-    "type": "Journal research",
-    "status": "Manuscripts in preparation",
-    "title": "Two journal manuscripts currently in preparation",
-    "note": "Titles and target journals are not publicly listed at this stage.",
+    "type": "Journal manuscripts",
+    "status": "In preparation",
+    "title": "Two journal manuscripts in preparation",
+    "note": "Titles and target journals are not listed because the manuscripts are not yet submitted.",
     "year": "Ongoing"
   }
 ]
