@@ -9,11 +9,13 @@
   async function load(){
     try{
       const keys=pageFiles[section];const values=await Promise.all(keys.map(json));const d=Object.fromEntries(keys.map((k,i)=>[k,values[i]]));
+      const interestItems=section==='education'?await json('interests'):null;
       window.PORTFOLIO_EDIT_TEXT={};try{window.PORTFOLIO_EDIT_TEXT.interface=await json('site-interface');}catch(_){}
       if(section==='education'){
         const e=d.education;$('education-degree').textContent=e.degree;$('education-school').textContent=e.school;
         $('education-period').textContent=e.period;$('education-cgpa').textContent=e.cgpa;$('education-recent').textContent=e.recentGpa;
         $('course-grid').innerHTML=e.courses.map(x=>'<span>'+esc(x)+'</span>').join('');
+        $('interests-list').innerHTML=interestItems.map((item,index)=>`<article class="interest-row"><span class="interest-number">0${index+1}</span><h3>${esc(item.name)}</h3><p>${esc(item.detail)}</p></article>`).join('');
       }
       if(section==='publications'){
         $('publication-list').innerHTML=d.publications.map((p,i)=>'<article class="publication-row"><div class="publication-num">0'+(i+1)+'</div><div><p class="publication-type">'+esc(p.type)+' · '+esc(p.year)+'</p><h3>'+esc(p.title)+'</h3><p class="publication-note">'+esc(p.note)+'</p>'+(safeUrl(p.link)?'<a class="publication-resource" href="'+safeUrl(p.link)+'" target="_blank" rel="noopener noreferrer">View document ↗</a>':'')+'</div><span class="status-pill">'+esc(p.status)+'</span></article>').join('');
@@ -25,7 +27,7 @@
       if(section==='skills')$('skills-grid').innerHTML=d.skills.map((x,i)=>'<div class="skill-group"><span>0'+(i+1)+' / '+esc(x.group)+'</span><h3>'+esc(x.group)+'</h3><div class="skill-pills">'+x.items.map(s=>'<span>'+esc(s)+'</span>').join('')+'</div></div>').join('');
       if(section==='recognition')$('recognition-grid').innerHTML=d.recognition.map((x,i)=>'<div class="recognition-card"><span class="recognition-num">0'+(i+1)+' <i>✳</i></span><h3>'+esc(x.title)+'</h3><p>'+esc(x.detail)+'</p><span class="recognition-year">'+esc(x.year)+'</span></div>').join('');
       if(section==='projects')renderProjects(d.projects);
-      const editKeys=[section, ...(section==='recognition'?['achievements']:[])];
+      const editKeys=[section, ...(section==='education'?['research']:[]), ...(section==='recognition'?['achievements']:[])];
       await Promise.all([...new Set(editKeys)].map(async k=>{try{const v=await json('site-'+k);window.PORTFOLIO_EDIT_TEXT[k]=v;}catch(_){}}));
       try{window.PORTFOLIO_EDIT_FONTS=await json('site-fonts');}catch(_){window.PORTFOLIO_EDIT_FONTS={styles:[]};}
       const editor=document.createElement('script');editor.src='site-editability.js';document.body.append(editor);
