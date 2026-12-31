@@ -18,7 +18,8 @@
     ],
     "visual": "molecule",
     "image": "assets/uploads/hope presentation.png",
-    "link": "https://drive.google.com/file/d/1HElguLW-rxCVISLeU7H30RbjL2cLwwzs/view?usp=drive_link"
+    "link": "https://drive.google.com/file/d/1HElguLW-rxCVISLeU7H30RbjL2cLwwzs/view?usp=drive_link",
+    "category": "Undergraduate Thesis"
   },
   {
     "title": "Portable solar-powered power bank",
@@ -38,7 +39,8 @@
     ],
     "visual": "solar",
     "image": "assets/uploads/WhatsApp Image 2026-11-01 at 00.44.10.jpeg",
-    "link": "https://drive.google.com/file/d/1CnayAWij0qFlt9JujGj-s9NX2_Z9PZTO/view?usp=drive_link"
+    "link": "https://drive.google.com/file/d/1CnayAWij0qFlt9JujGj-s9NX2_Z9PZTO/view?usp=drive_link",
+    "category": "Solar Energy and Applications"
   },
   {
     "title": "Thermal Performance Assessment of Aerogel-Integrated Glazing for Reduced Solar Heat Gain",
@@ -59,7 +61,8 @@
     "image": "assets/uploads/Screenshot 2026-11-01 001246.png",
     "link": "https://drive.google.com/file/d/1HZkLVJSejqUNIUc67azmPmiNz2j3vScn/view?usp=drive_link",
     "summary": "Compared simulated solar gains and cooling-energy results for single, double and aerogel-integrated glazing in a building-energy coursework study.",
-    "outcome": "Prepared comparative plots from supplied numerical values. The underlying DesignBuilder project files are not included in this repository, so the figures are not independently reproducible from the source model here."
+    "outcome": "Prepared comparative plots from supplied numerical values. The underlying DesignBuilder project files are not included in this repository, so the figures are not independently reproducible from the source model here.",
+    "category": "Building Energy Performance and Efficiency"
   },
   {
     "title": "Recuperative Rankine Cycle Analysis",
@@ -80,7 +83,8 @@
     ],
     "visual": "cycle",
     "image": "assets/uploads/Screenshot 2026-09-07 224225.png",
-    "link": "https://drive.google.com/file/d/1_4CZL1O2CLvT1tYv-bUiv1IL83juDs8W/view?usp=drive_link"
+    "link": "https://drive.google.com/file/d/1_4CZL1O2CLvT1tYv-bUiv1IL83juDs8W/view?usp=drive_link",
+    "category": "Selected Academic Coursework and Engineering Projects"
   },
   {
     "title": "Heat- and smoke-sensor fire alarm prototype",
@@ -100,7 +104,8 @@
     ],
     "visual": "circuit",
     "image": "assets/uploads/WhatsApp Image 2026-11-01 at 00.20.30.jpeg",
-    "link": "https://drive.google.com/file/d/1f_BAmnVzI_I-Tv3uyS3zT1YBEdP33us7/view?usp=drive_link"
+    "link": "https://drive.google.com/file/d/1f_BAmnVzI_I-Tv3uyS3zT1YBEdP33us7/view?usp=drive_link",
+    "category": "Selected Academic Coursework and Engineering Projects"
   },
   {
     "title": "Solar cell and photovoltaic panel simulation",
@@ -120,7 +125,8 @@
     ],
     "visual": "solar",
     "image": "assets/uploads/WhatsApp Image 2026-11-01 at 00.29.38.jpeg",
-    "link": "https://drive.google.com/file/d/1YKPukSTxG_kav0MNCwfrORmRPawz22_E/view?usp=drive_link"
+    "link": "https://drive.google.com/file/d/1YKPukSTxG_kav0MNCwfrORmRPawz22_E/view?usp=drive_link",
+    "category": "Solar Energy and Applications"
   },
   {
     "title": "PLC- Ladder Diagram Logic using LOGO Software",
@@ -140,6 +146,111 @@
     ],
     "visual": "circuit",
     "image": "assets/uploads/Screenshot 2026-09-08 122718.png",
-    "link": "https://drive.google.com/file/d/1cHbsLV0hk68Q4SbtC0jrAEmrdI6VyBrv/view?usp=drive_link"
+    "link": "https://drive.google.com/file/d/1cHbsLV0hk68Q4SbtC0jrAEmrdI6VyBrv/view?usp=drive_link",
+    "category": "Selected Academic Coursework and Engineering Projects"
+  },
+  {
+    "title": "OECD/NEA Burn-up Credit Benchmark — OpenMC",
+    "kind": "Research",
+    "category": "Nuclear Energy and Reactor Physics",
+    "topic": "Monte Carlo neutron transport",
+    "year": "2026",
+    "featured": true,
+    "summary": "OpenMC pin-cell study based on Sub-phase I of the OECD/NEA Burn-up Credit Benchmark Phase VIII, evaluating the reactivity effects of 25 burn-up credit nuclides.",
+    "approach": "Modelled the reference fuel and individual nuclide cases, a B-10 calibration case and the combined 25-nuclide case using OpenMC 0.16.0 and ENDF/B-VIII.0 nuclear data.",
+    "outcome": "Compared calculated reactivity changes with published NEA results. This is a code-to-code benchmark comparison, not experimental validation; differences and nuclear-data distinctions are documented in the repository.",
+    "metric": "OpenMC 0.16.0",
+    "metricLabel": "Benchmark modelling · 2026",
+    "tools": [
+      "OpenMC",
+      "Monte Carlo neutron transport",
+      "ENDF/B-VIII.0",
+      "Reactivity analysis"
+    ],
+    "visual": "cycle",
+    "repoLink": "https://github.com/DilshadSultana/OECD-NEA-OpenMC-Subphase-I"
+  },
+  {
+    "title": "BWRX-300-Referenced Load-Following Dispatch Study",
+    "kind": "Research",
+    "category": "Nuclear Energy and Reactor Physics",
+    "topic": "SMR system-level dispatch modelling",
+    "year": "2026",
+    "featured": true,
+    "summary": "A reproducible Python study examining how minimum stable output and power-ramp envelopes affect a unit's ability to track requested electrical output, using a 300 MWe BWRX-300 reference point.",
+    "approach": "Implemented fixed and piecewise ramp constraints, controlled sensitivity studies, synthetic demand profiles and an optional adapter for public electricity-system time series.",
+    "outcome": "Includes analytical benchmarks and automated tests. It is a reduced-order dispatch abstraction, not a reactor-physics, plant-control or safety simulator, and is not validated against BWRX-300 operating data.",
+    "metric": "Python",
+    "metricLabel": "System performance modelling · v1.2.0",
+    "tools": [
+      "Python",
+      "Load-following analysis",
+      "Ramp-rate sensitivity",
+      "Automated testing"
+    ],
+    "visual": "cycle",
+    "repoLink": "https://github.com/DilshadSultana/SMR-System-Performance"
+  },
+  {
+    "title": "Fuel-Pin Thermal Behaviour and Point Kinetics",
+    "kind": "Research",
+    "category": "Nuclear Energy and Reactor Physics",
+    "topic": "Fuel thermal modelling and reactor kinetics",
+    "year": "2026",
+    "featured": true,
+    "summary": "An exploratory Python model coupling radial UO₂ fuel-pin heat conduction, six-group point kinetics and Doppler feedback for a PWR-type fuel rod.",
+    "approach": "Implemented thermal, kinetics and coupled-feedback calculations with sourced and assumed inputs identified in the repository, alongside analytical cross-checks and sensitivity analysis.",
+    "outcome": "Numerical verification is documented, but the model has not been validated against experimental or plant data and is not a reactor safety tool.",
+    "metric": "Python",
+    "metricLabel": "Exploratory reactor-physics model",
+    "tools": [
+      "Fuel heat conduction",
+      "Six-group point kinetics",
+      "Doppler feedback",
+      "Sensitivity analysis"
+    ],
+    "visual": "cycle",
+    "repoLink": "https://github.com/DilshadSultana/Fuel-pin-Kinetics"
+  },
+  {
+    "title": "VVER-1200 Hot-Leg and Cold-Leg LOCA with Station Blackout",
+    "kind": "Coursework",
+    "category": "Nuclear Energy and Reactor Physics",
+    "topic": "PCTRAN VVER-1200 accident scenarios",
+    "year": "2026",
+    "featured": true,
+    "summary": "Group coursework comparing selected hot-leg and cold-leg loss-of-coolant accident cases combined with station blackout in the PCTRAN VVER-1200 simulator.",
+    "approach": "Ran assigned cases spanning two break sizes and two break locations under the documented scenario conditions; contributed simulation runs, result visualisations, the report conclusion and presentation.",
+    "outcome": "The repository preserves the group's submitted report, presentation and results. Reported values are transcribed from the group work, not independently re-simulated or validated; the project is collaborative coursework.",
+    "metric": "PCTRAN",
+    "metricLabel": "Group coursework · April 2026",
+    "tools": [
+      "PCTRAN VVER-1200",
+      "LOCA/SBO scenarios",
+      "Simulation data visualisation",
+      "Group technical reporting"
+    ],
+    "visual": "cycle",
+    "repoLink": "https://github.com/DilshadSultana/vver1200-loca-sbo-pctran"
+  },
+  {
+    "title": "VVER-1200 Extended Station Blackout Transient",
+    "kind": "Simulation",
+    "category": "Nuclear Energy and Reactor Physics",
+    "topic": "PCTRAN transient simulation",
+    "year": "2026",
+    "featured": true,
+    "summary": "PCTRAN VVER-1200 extended station blackout transient study, preserving simulator exports and supporting materials across a transient of approximately 1,800 seconds.",
+    "approach": "Organised the simulator data exports, original plots, manuscript and supporting PCTRAN files for inspection and analysis.",
+    "outcome": "The repository documents an extended SBO transient only. It does not demonstrate operator-recovery-delay cases or establish plant-level safety margins; results are simulator outputs, not plant measurements.",
+    "metric": "PCTRAN VVER-1200",
+    "metricLabel": "Extended SBO transient",
+    "tools": [
+      "PCTRAN",
+      "Transient analysis",
+      "Simulator data processing"
+    ],
+    "visual": "cycle",
+    "repoLink": "https://github.com/DilshadSultana/VVER1200-SBO-Operation-Delay"
   }
 ]
