@@ -1,11 +1,11 @@
 {
   "name": "Dilshad Sultana",
   "heroImage": "assets/dilshad-portrait.webp",
-  "heroRoleLabel": "Graduate of Energy Science and Engineering · KUET · Bangladesh",
+  "heroRoleLabel": "B.Sc. Energy Science & Engineering · KUET · Bangladesh",
   "initials": "DS",
-  "role": "Energy Science & Engineering ",
+  "role": "Energy Science & Engineering",
   "eyebrow": "Energy Science & Engineering",
-  "headline": "Researching better energy futures.",
+  "headline": "Nuclear energy, reactor systems and sustainable power.",
   "location": "Bangladesh",
   "email": "dilshadsultana660@gmail.com",
   "linkedIn": "https://www.linkedin.com/in/dilshad-sultana",
@@ -14,23 +14,23 @@
   "orcid": "https://orcid.org/0009-0002-9155-0923",
   "cvUrl": "https://drive.google.com/file/d/1wCIHfdJ2sSFqutYLYGP2WC22HcFRT-30/view?usp=drive_link",
   "previousPortfolio": "https://sites.google.com/stud.kuet.ac.bd/dilshadacademicportfolio/home",
-  "availability": "Open to MSc research opportunities · 2027",
-  "aboutLead": "An engineering foundation, a research mindset, and a direction toward renewable integration.",
+  "availability": "Interested in fully funded graduate research opportunities · 2027",
+  "aboutLead": "Energy engineering graduate developing a research focus in nuclear systems and advanced energy technologies.",
   "about": [
-    "My next academic goal is to deepen my expertise in power systems, energy storage and renewable energy integration. I am interested in graduate research that connects rigorous analysis with practical energy-sector challenges."
+    "I graduated in Energy Science and Engineering from Khulna University of Engineering & Technology (KUET). My current graduate-research interest is small modular reactors (SMRs), with broader interests in reactor systems, nuclear safety analysis and hybrid energy systems. My project work includes computational modelling, PCTRAN transient studies, OpenMC benchmark analysis and experimental solar-energy applications."
   ],
   "stats": [
     {
-      "value": "August, 2026",
-      "label": "KUET graduate"
+      "value": "2026",
+      "label": "B.Sc. graduate · KUET"
     },
     {
-      "value": "07",
-      "label": "Academic Research & Technical Projects"
+      "value": "Nuclear energy",
+      "label": "Primary graduate research direction"
     },
     {
-      "value": "03",
-      "label": "University merit scholarships"
+      "value": "SMRs",
+      "label": "Current research interest"
     }
   ]
 }
