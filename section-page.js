@@ -28,13 +28,7 @@
       }
       if(section==='skills'){
         const logoBase='https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/';
-        const skillLogos={
-          'DesignBuilder (EnergyPlus)':'designbuilder.svg','ANSYS Workbench':'ansys.svg','EES':'ees.svg','ASPEN HYSYS':'hysys.svg','Simulink':'simulink.svg','Homer':'homer.svg',
-          'Python':'python.svg','MATLAB':'matlab.svg','Microsoft Excel':'excel.svg',
-          'SolidWorks':'solidworks.svg','CAD':'autocad.svg','Arduino':'arduino.svg','Tinkercad':'tinkercad.svg','Revit':'revit.svg',
-          'LaTeX':'overleaf.svg','Canva':'canva.svg','draw.io':'drawio.svg'
-        };
-        $('skills-grid').innerHTML=d.skills.map((x,i)=>'<div class="skill-group"><span>0'+(i+1)+' / '+esc(x.group)+'</span><h3>'+esc(x.group)+'</h3><div class="skill-pills">'+x.items.map(s=>'<span class="skill-pill">'+(skillLogos[s]?'<img src="'+logoBase+skillLogos[s]+'" alt="" loading="lazy">':'')+'<span>'+esc(s)+'</span></span>').join('')+'</div></div>').join('');
+        $('skills-grid').innerHTML=d.skills.map((x,i)=>'<div class="skill-group"><span>0'+(i+1)+' / '+esc(x.group)+'</span><h3>'+esc(x.group)+'</h3><div class="skill-pills">'+x.items.map(skill=>'<span class="skill-pill"><img src="'+(skill.logo.startsWith('local:')?'assets/skills/'+skill.logo.slice(6):logoBase+skill.logo)+'" alt="" loading="lazy"><span>'+esc(skill.name)+'</span></span>').join('')+'</div></div>').join('');
       }
       if(section==='recognition')$('recognition-grid').innerHTML=d.recognition.map((x,i)=>'<div class="recognition-card"><span class="recognition-num">0'+(i+1)+' <i>✳</i></span><h3>'+esc(x.title)+'</h3><p>'+esc(x.detail)+'</p><span class="recognition-year">'+esc(x.year)+'</span></div>').join('');
       if(section==='projects')renderProjects(d.projects);
