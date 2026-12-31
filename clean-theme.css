@@ -180,3 +180,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent)}
 .skills-grid .skill-pill img{display:block;width:30px;height:30px;object-fit:contain;flex:0 0 30px;}
 .skills-grid .skill-pill>span{font:inherit;letter-spacing:0;text-transform:none;color:inherit;}
 @media(max-width:480px){.skills-grid .skill-pill{min-height:44px;padding:6px 9px;gap:7px;font-size:.74rem;}.skills-grid .skill-pill img{width:26px;height:26px;flex-basis:26px;}}
+
+
+/* Project page grouped by the portfolio's research and project areas. */
+.project-grid.project-category-list{display:block;margin-top:58px;}
+.project-category{margin:0 0 58px;}
+.project-category:last-child{margin-bottom:0;}
+.project-category-heading{display:flex;align-items:baseline;gap:16px;margin:0 0 22px;padding-bottom:13px;border-bottom:1px solid var(--line);}
+.project-category-heading>span{flex:0 0 auto;color:var(--accent);font-size:.7rem;font-weight:800;letter-spacing:.12em;}
+.project-category-heading h2{margin:0;color:var(--ink);font-size:clamp(1.35rem,2.3vw,1.85rem);font-weight:600;line-height:1.25;}
+.project-category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;}
+@media(max-width:900px){.project-category-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){.project-category{margin-bottom:43px;}.project-category-heading{gap:10px;}.project-category-grid{grid-template-columns:1fr;}}
+.project-dialog .button-dark+.button-dark{margin-left:10px;}
