@@ -20,7 +20,7 @@
   $('about-copy').innerHTML=d.about.map(p=>`<p>${esc(p)}</p>`).join('');
   $('stats-grid').innerHTML=d.stats.map(s=>`<div class="stat"><strong>${esc(s.value)}</strong><span>${esc(s.label)}</span></div>`).join('');
   $('course-grid').innerHTML=d.education.courses.map(s=>`<span>${esc(s)}</span>`).join('');
-  $('interests-list').innerHTML=d.interests.map((s,i)=>`<a class="interest-row" href="#projects"><span class="interest-number">0${i+1}</span><h3>${esc(s.name)}</h3><p>${esc(s.detail)}</p><span class="interest-arrow" aria-hidden="true">↗</span></a>`).join('');
+  const interestsList=$('interests-list'); if(interestsList) interestsList.innerHTML=d.interests.map((s,i)=>`<a class="interest-row" href="#projects"><span class="interest-number">0${i+1}</span><h3>${esc(s.name)}</h3><p>${esc(s.detail)}</p><span class="interest-arrow" aria-hidden="true">↗</span></a>`).join('');
   const filters=[
     {key:'All work', label:ui('filterAll','All work')},
     {key:'Research', label:ui('filterResearch','Research')},
