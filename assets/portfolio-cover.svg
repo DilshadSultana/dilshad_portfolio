@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 439" role="img" aria-label="Abstract energy research landscape in cream, sage and forest green">
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f8f1df"/><stop offset="1" stop-color="#eee9d9"/></linearGradient>
+ <linearGradient id="green" x2="0" y2="1"><stop stop-color="#456d58"/><stop offset="1" stop-color="#06392f"/></linearGradient>
+ <linearGradient id="sage" x2="0" y2="1"><stop stop-color="#c4c9a9"/><stop offset="1" stop-color="#849b7d"/></linearGradient>
+ <pattern id="grain" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="4" cy="7" r=".8" fill="#9b9a7e" opacity=".16"/><circle cx="23" cy="25" r=".7" fill="#9b9a7e" opacity=".13"/></pattern>
+</defs>
+<rect width="1400" height="439" fill="url(#paper)"/><rect width="1400" height="439" fill="url(#grain)"/>
+<g fill="none" stroke="#82977b" stroke-width="1.5" opacity=".46"><path d="M-80 30C160 -80 340 10 480 190S720 350 890 190"/><path d="M-60 80C180 -20 350 70 480 220S700 360 870 220"/><path d="M1030 -70C1170 40 1200 190 1430 240"/><circle cx="118" cy="112" r="105" stroke-dasharray="4 9"/><circle cx="1280" cy="92" r="110" stroke-dasharray="4 10"/></g>
+<g transform="translate(120 122)" fill="none" stroke="#7e987e" stroke-width="4" opacity=".66"><ellipse rx="72" ry="27" transform="rotate(48)"/><ellipse rx="72" ry="27" transform="rotate(-48)"/><ellipse rx="72" ry="27" transform="rotate(90)"/><circle r="10" fill="#789477" stroke="none"/><circle cx="62" cy="0" r="5" fill="#789477" stroke="none"/><circle cx="-37" cy="-52" r="5" fill="#789477" stroke="none"/></g>
+<g transform="translate(1285 85)" fill="none" stroke="#7e987e" stroke-width="3" opacity=".55"><ellipse rx="49" ry="18" transform="rotate(48)"/><ellipse rx="49" ry="18" transform="rotate(-48)"/><circle r="7" fill="#789477" stroke="none"/></g>
+<g opacity=".75" stroke="#738b76" fill="none" stroke-width="2"><path d="M960 326L1000 185L1040 326M980 260h40M970 290h60M1000 185v141M955 326h90"/><path d="M1060 326L1100 145L1140 326M1080 245h40M1070 285h60M1100 145v181M1055 326h90"/><path d="M1000 185L1100 145L1140 326L1040 326Z" opacity=".25"/><path d="M1020 210L1080 210M1010 235L1090 235"/></g>
+<g opacity=".7"><path d="M1190 320c20-22 44-22 64 0 25-30 56-25 76 0 17-23 41-20 57 0v55h-197Z" fill="#8ca083"/><path d="M1215 315c-8-55 5-95 35-95s42 40 35 95Z" fill="#b9c1a5" stroke="#6f8874" stroke-width="2"/><path d="M1210 220q40-18 80 0" fill="none" stroke="#6f8874" stroke-width="3"/><path d="M1235 202c-25-25 5-38 0-60 30 24 18 39 30 52 10-21 25-28 19-48 35 40 10 65-4 76h-45Z" fill="#d9d8c6" opacity=".8"/></g>
+<path d="M0 310C210 280 330 330 510 346S850 360 1010 325s260-20 390-5v119H0Z" fill="url(#sage)"/>
+<path d="M0 345C190 305 340 350 520 370s320 0 470-23 270-20 410-7v99H0Z" fill="#c47b6d"/>
+<path d="M0 359C180 330 345 375 525 389s300-1 470-27 265-18 405-5v82H0Z" fill="#66846d"/>
+<path d="M0 386C205 354 350 395 530 408s315-1 480-25 270-13 390 0v56H0Z" fill="#06392f"/>
+<path d="M0 381C205 349 350 390 530 403s315-1 480-25 270-13 390 0" fill="none" stroke="#f5efdf" stroke-width="3"/>
+</svg>
