@@ -4,7 +4,7 @@
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safeUrl = value => {const x=String(value||'').trim();return (x.startsWith('https://')||x.startsWith('http://')||x.startsWith('mailto:')||x.startsWith('./')||x.startsWith('/')||x.startsWith('assets/'))?esc(x):'';};
-  const pageFiles = {education:['education'],projects:['projects'],publications:['publications'],experience:['experience','training'],skills:['skills'],recognition:['recognition']};
+  const pageFiles = {education:['education'],projects:['projects'],publications:['publications'],experience:['experience'],training:['training'],skills:['skills'],recognition:['recognition']};
   async function json(path){const r=await fetch('data/'+path+'.json',{cache:'no-cache'});if(!r.ok)throw new Error(path+' data unavailable');return r.json();}
   async function load(){
     try{
@@ -24,6 +24,8 @@
       }
       if(section==='experience'){
         $('experience-list').innerHTML=d.experience.map(x=>'<article class="experience-item"><div class="experience-year">'+esc(x.year)+'</div><h3>'+esc(x.role)+'</h3><strong>'+esc(x.place)+'</strong><p>'+esc(x.description)+'</p></article>').join('');
+      }
+      if(section==='training'){
         $('training-list').innerHTML=d.training.map(x=>'<article class="training-item"><span>'+esc(x.year)+' · '+esc(x.detail)+'</span><h3>'+esc(x.name)+'</h3><p>'+esc(x.source)+'</p></article>').join('');
       }
       if(section==='skills'){
