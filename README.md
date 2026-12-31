@@ -4,7 +4,7 @@ A static academic portfolio website for Dilshad Sultana, built with HTML, CSS, J
 
 ## Website content
 
-The portfolio presents academic background, research interests, selected engineering projects, conference work, experience, technical skills and contact links. Its current research direction is nuclear energy, particularly small modular reactors (SMRs), with additional interests in reactor-system modelling and hybrid energy systems.
+The portfolio presents a B.Sc. background in Energy Science and Engineering, including academic projects, experimental work, energy-system modelling, sustainable fuels, renewable energy applications, conference work, experience and technical skills.
 
 ## Project structure
 
