@@ -25,3 +25,13 @@
 
 /* Dedicated single-column pages after separating ECA and Training Exposures. */
 .eca-layout,.training-layout{grid-template-columns:minmax(0,1fr);max-width:850px;}
+
+
+/* Center the Training Exposures page without changing its typography or palette. */
+.training-exposures-page .section-heading{display:block;text-align:center;}
+.training-exposures-page .section-index{text-align:center;padding:0 0 14px;}
+.training-exposures-page .section-heading h2{margin-inline:auto;}
+.training-exposures-page .training-layout{text-align:center;margin-inline:auto;}
+.training-exposures-page .column-label{text-align:center;}
+.training-exposures-page .training-list{text-align:center;}
+.training-exposures-page .training-item p{margin-inline:auto;}
