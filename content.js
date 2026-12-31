@@ -138,7 +138,7 @@ window.PORTFOLIO_DATA = {
       "number": "02"
     },
     {
-      "title": "Thermal Performance Assessment of Aerogel-Integrated Glazing System  for Reduced Solar Heat Gain in Building ",
+      "title": "Thermal Performance Assessment of Aerogel-Integrated Glazing for Reduced Solar Heat Gain",
       "kind": "Simulation",
       "topic": "Building energy",
       "year": "2025",
@@ -155,6 +155,8 @@ window.PORTFOLIO_DATA = {
       "visual": "glazing",
       "image": "assets/uploads/Screenshot 2026-11-01 001246.png",
       "link": "https://drive.google.com/file/d/1HZkLVJSejqUNIUc67azmPmiNz2j3vScn/view?usp=drive_link",
+      "summary": "Compared simulated solar gains and cooling-energy results for single, double and aerogel-integrated glazing in a building-energy coursework study.",
+      "outcome": "Prepared comparative plots from supplied numerical values. The underlying DesignBuilder project files are not included in this repository, so the figures are not independently reproducible from the source model here.",
       "id": "project-3",
       "number": "03"
     },
@@ -250,13 +252,13 @@ window.PORTFOLIO_DATA = {
     {
       "title": "PLC- Ladder Diagram Logic using LOGO Software",
       "kind": "Simulation",
-      "topic": " PLC Programming, Automation",
+      "topic": "PLC programming and automation",
       "year": "2024",
       "featured": true,
       "summary": "Developed and analyzed PLC-based control logic using ladder diagrams to implement basic industrial automation and sequential control operations. The project involved translating control requirements into ladder logic using input contacts, output coils, series and parallel logic, and fundamental control instructions.",
       "outcome": "Successfully developed ladder-logic-based control sequences and gained practical understanding of PLC programming, digital control logic, input–output interfacing, and the implementation of automated control systems.",
-      "metric": "PLC ",
-      "metricLabel": "Course Work- ESE 3218",
+      "metric": "PLC",
+      "metricLabel": "Coursework · ESE 3218",
       "tools": [
         "PLC Programming",
         "Ladder Logic",
