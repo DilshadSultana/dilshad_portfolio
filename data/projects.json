@@ -60,14 +60,14 @@
     "link": "https://drive.google.com/file/d/1HZkLVJSejqUNIUc67azmPmiNz2j3vScn/view?usp=drive_link"
   },
   {
-    "title": "Recuperative Organic Rankine Cycle analysis",
+    "title": "Recuperative Rankine Cycle Analysis",
     "kind": "Simulation",
     "topic": "Thermal systems",
     "year": "2025",
     "featured": true,
-    "summary": "Energetic and exergetic evaluation of a recuperative Organic Rankine Cycle.",
-    "approach": "Modelled and cross-checked thermodynamic performance using Engineering Equation Solver and Python.",
-    "outcome": "Examined system performance through energy and exergy calculations.",
+    "summary": "Energy and exergy analysis of a recuperative Rankine-cycle coursework model using water as the working fluid, as specified in the problem statement and Python calculation.",
+    "approach": "Transcribed and ran the submitted thermodynamic calculation using Engineering Equation Solver and Python; the reported balances require further review.",
+    "outcome": "Recorded the coursework calculation and identified thermodynamic consistency issues, including exergy efficiency above 100% and negative entropy-generation results. These results are not presented as validated performance.",
     "metric": "EES + Python",
     "metricLabel": "Course Work- ESE 4116",
     "tools": [
