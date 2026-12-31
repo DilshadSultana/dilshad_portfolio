@@ -3,12 +3,12 @@
     "home": [
       {
         "key": "navHome",
-        "selector": ".site-nav a[href=\"#top\"]",
+        "selector": ".site-nav a[href=\"index.html#top\"]",
         "mode": "whole"
       },
       {
         "key": "navAbout",
-        "selector": ".site-nav a[href=\"#about\"]",
+        "selector": ".site-nav a[href=\"index.html#about\"]",
         "mode": "whole"
       },
       {
@@ -48,7 +48,7 @@
       },
       {
         "key": "navContact",
-        "selector": ".site-nav a[href=\"#contact\"]",
+        "selector": ".site-nav a[href=\"index.html#contact\"]",
         "mode": "whole"
       },
       {
