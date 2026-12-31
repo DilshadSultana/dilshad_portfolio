@@ -72,7 +72,12 @@
     {
       "category": "Simulation Courses",
       "courses": [
-        "Energy Engineering Simulation I (Ansys) & II (Design Builder)"
+        "Energy Engineering Simulation I (DesignBuilder)",
+        "Energy Engineering Simulation II (ANSYS)",
+        "SolidWorks",
+        "Aspen HYSYS",
+        "MATLAB",
+        "PCTRAN"
       ]
     },
     {
