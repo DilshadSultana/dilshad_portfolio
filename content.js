@@ -10,7 +10,7 @@ window.PORTFOLIO_DATA = {
   "initials": "DS",
   "role": "Energy Science & Engineering",
   "eyebrow": "Energy Science & Engineering",
-  "headline": "Energy systems, sustainable technologies and engineering applications.",
+  "headline": "Researching better energy futures.",
   "location": "Bangladesh",
   "email": "dilshadsultana660@gmail.com",
   "linkedIn": "https://www.linkedin.com/in/dilshad-sultana",
@@ -20,22 +20,22 @@ window.PORTFOLIO_DATA = {
   "cvUrl": "https://drive.google.com/file/d/1wCIHfdJ2sSFqutYLYGP2WC22HcFRT-30/view?usp=drive_link",
   "previousPortfolio": "https://sites.google.com/stud.kuet.ac.bd/dilshadacademicportfolio/home",
   "availability": "Interested in fully funded graduate research opportunities · 2027",
-  "aboutLead": "Energy Science and Engineering graduate with academic work across sustainable fuels, renewable energy, thermal systems and engineering analysis.",
+  "aboutLead": "An engineering foundation, a research mindset, and a direction toward renewable integration.",
   "about": [
-    "I graduated in Energy Science and Engineering from Khulna University of Engineering & Technology (KUET). My undergraduate work spans biodiesel production from blended jojoba and sesbania oils, solar-powered portable energy storage, building-energy simulation, thermal and power-system analysis, and engineering design. I use laboratory experimentation, computational modelling and data analysis to examine practical energy and sustainability challenges."
+    "My next academic goal is to deepen my expertise in power systems, energy storage and renewable energy integration. I am interested in graduate research that connects rigorous analysis with practical energy-sector challenges."
   ],
   "stats": [
     {
-      "value": "2026",
-      "label": "B.Sc. graduate · KUET"
+      "value": "August, 2026",
+      "label": "KUET graduate"
     },
     {
-      "value": "Energy systems",
-      "label": "Core academic discipline"
+      "value": "07",
+      "label": "Academic Research & Technical Projects"
     },
     {
-      "value": "Applied engineering",
-      "label": "Experimental & computational work"
+      "value": "03",
+      "label": "University merit scholarships"
     }
   ],
   "education": {
