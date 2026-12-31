@@ -1,22 +1,22 @@
 [
   {
-    "name": "Renewable Energy Integration & Sustainable Energy Systems",
-    "detail": "Solar PV, hybrid renewable systems and pathways toward reliable, low-carbon power."
+    "name": "Nuclear Energy and Small Modular Reactors",
+    "detail": "SMR system performance, reactor-physics modelling, reactor safety and transient analysis. Current primary graduate-research direction."
   },
   {
-    "name": "Power Systems, Smart Grids & Microgrids",
-    "detail": "Grid operation, flexibility, microgrids and the integration of variable renewable resources."
+    "name": "Hybrid Energy Systems and Renewable Integration",
+    "detail": "System-level integration of nuclear and renewable generation, energy storage and flexible power systems."
   },
   {
-    "name": "Building Energy Efficiency & Simulation",
-    "detail": "Building energy modelling, thermal performance assessment, energy-efficient glazing and cooling demand optimization."
+    "name": "Reactor Modelling and Computational Analysis",
+    "detail": "Monte Carlo neutron transport, point kinetics, fuel-pin thermal modelling and simulation-based system studies."
   },
   {
-    "name": "Nuclear Energy & Reactor Technology",
-    "detail": "Nuclear power generation, reactor safety, thermal-hydraulic analysis and advanced nuclear energy technologies."
+    "name": "Solar Energy and Experimental Applications",
+    "detail": "Photovoltaic systems, portable energy storage, prototype development and experimental performance evaluation."
   },
   {
-    "name": "Biofuels, Fuel Conversion & Alternative Energy",
-    "detail": "Biodiesel production, sustainable fuel conversion, process optimization and characterization of alternative fuel feedstocks."
+    "name": "Biofuels and Sustainable Fuel Conversion",
+    "detail": "Biodiesel production from non-edible feedstocks, process variables and fuel-property characterization."
   }
 ]
