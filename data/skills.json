@@ -24,7 +24,7 @@
       },
       {
         "name": "Google Colab",
-        "logo": "colab.svg"
+        "logo": "local:colab.svg"
       }
     ]
   },
@@ -45,7 +45,7 @@
       },
       {
         "name": "PCTRAN",
-        "logo": "pctran.svg"
+        "logo": "local:pctran.svg"
       }
     ]
   },
@@ -90,7 +90,7 @@
       },
       {
         "name": "Siemens LOGO! Soft Comfort",
-        "logo": "logo-soft.svg"
+        "logo": "local:logo-soft.svg"
       },
       {
         "name": "CAD",
