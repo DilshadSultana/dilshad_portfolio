@@ -95,5 +95,79 @@
         "Energy in Built Environment"
       ]
     }
+  ],
+  "academicTerms": [
+    {
+      "session": "2020–2021",
+      "year": "First",
+      "term": "First",
+      "registeredCredits": "20.50",
+      "earnedCredits": "20.50",
+      "tgpa": "3.25",
+      "cgpa": "3.25"
+    },
+    {
+      "session": "2020–2021",
+      "year": "First",
+      "term": "Second",
+      "registeredCredits": "20.75",
+      "earnedCredits": "17.75",
+      "tgpa": "3.00",
+      "cgpa": "3.13"
+    },
+    {
+      "session": "2021–2022",
+      "year": "Second",
+      "term": "First",
+      "registeredCredits": "19.75",
+      "earnedCredits": "19.75",
+      "tgpa": "2.83",
+      "cgpa": "3.03"
+    },
+    {
+      "session": "2021–2022",
+      "year": "Second",
+      "term": "Second",
+      "registeredCredits": "19.00",
+      "earnedCredits": "19.00",
+      "tgpa": "2.99",
+      "cgpa": "3.02"
+    },
+    {
+      "session": "2022–2023",
+      "year": "Third",
+      "term": "First",
+      "registeredCredits": "20.50",
+      "earnedCredits": "20.50",
+      "tgpa": "3.35",
+      "cgpa": "3.09"
+    },
+    {
+      "session": "2022–2023",
+      "year": "Third",
+      "term": "Second",
+      "registeredCredits": "20.50",
+      "earnedCredits": "20.50",
+      "tgpa": "3.39",
+      "cgpa": "3.14"
+    },
+    {
+      "session": "2023–2024",
+      "year": "Fourth",
+      "term": "First",
+      "registeredCredits": "19.50",
+      "earnedCredits": "18.00",
+      "tgpa": "3.69",
+      "cgpa": "3.20"
+    },
+    {
+      "session": "2023–2024",
+      "year": "Fourth",
+      "term": "Second",
+      "registeredCredits": "19.50",
+      "earnedCredits": "21.00",
+      "tgpa": "3.69",
+      "cgpa": "3.27"
+    }
   ]
 }
