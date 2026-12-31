@@ -200,3 +200,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent)}
 @media(max-width:900px){.project-category-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:600px){.project-category{margin-bottom:43px;}.project-category-heading{gap:10px;}.project-category-grid{grid-template-columns:1fr;}}
 .project-dialog .button-dark+.button-dark{margin-left:10px;}
+
+
+/* Skills page: centered layout, compact spacing, single category headings */
+.skills-section{padding-block:58px 64px;}
+.skills-section>.section-heading{display:flex;justify-content:center;align-items:center;gap:14px;margin:0 auto;text-align:center;}
+.skills-section>.section-heading>div:last-child{text-align:center;}
+.skills-section .section-heading h2{color:var(--dark);}
+.skills-grid{width:min(100%,1040px);margin:30px auto 0;padding-top:22px;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 36px;text-align:center;}
+.skill-group{display:flex;flex-direction:column;align-items:center;}
+.skill-group h3{margin:0 0 12px;color:var(--dark);font-size:1.15rem;}
+.skills-grid .skill-pills{justify-content:center;gap:8px;}
+.skills-grid .skill-pill{min-height:42px;padding:5px 9px;gap:7px;}
+.skills-grid .skill-pill img{width:26px;height:26px;flex-basis:26px;}
+@media(max-width:780px){.skills-section{padding-block:44px 48px;}.skills-grid{grid-template-columns:1fr;gap:22px;margin-top:22px;padding-top:18px;}}
