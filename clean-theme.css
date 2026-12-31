@@ -194,7 +194,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent)}
 .project-category{margin:0 0 58px;}
 .project-category:last-child{margin-bottom:0;}
 .project-category-heading{display:flex;align-items:baseline;gap:16px;margin:0 0 22px;padding-bottom:13px;border-bottom:1px solid var(--line);}
-.project-category-heading>span{flex:0 0 auto;color:var(--accent);font-size:.7rem;font-weight:800;letter-spacing:.12em;}
 .project-category-heading h2{margin:0;color:var(--ink);font-size:clamp(1.35rem,2.3vw,1.85rem);font-weight:600;line-height:1.25;}
 .project-category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;}
 @media(max-width:900px){.project-category-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
