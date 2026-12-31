@@ -13,8 +13,6 @@
   const fill = (id, value) => { const el=$(id); if(el) el.textContent=value||''; };
   fill('brand-name', d.name); fill('hero-kicker',d.eyebrow); fill('hero-headline',d.headline); fill('hero-description',d.heroDescription); fill('hero-role-label',d.heroRoleLabel||'Energy Science & Engineering · KUET · Bangladesh'); fill('hero-availability',d.availability); fill('about-lead',d.aboutLead); fill('education-degree',d.education.degree); fill('education-school',d.education.school); fill('education-period',d.education.period); fill('education-cgpa',d.education.cgpa); fill('education-recent',d.education.recentGpa); fill('contact-availability',d.availability);
   document.title = `${d.name} — Academic Portfolio`;
-  const parts = (d.name || '').trim().split(/\s+/).filter(Boolean);
-  if(parts.length){const last=parts.pop(); $('hero-title').innerHTML = `${esc(parts.join(' ')||last)}<br><em>${parts.length?esc(last):''}${parts.length&&!last.endsWith('.')?'.':''}</em>`;}
   document.querySelectorAll('.wordmark-mark, .monogram-art>span, .footer-name strong').forEach(el => el.textContent=d.initials||'DS');
   fill('hero-role',d.role); const portrait=$('hero-portrait'); if(portrait && safeUrl(d.heroImage)) portrait.src=safeUrl(d.heroImage);
   $('about-copy').innerHTML=d.about.map(p=>`<p>${esc(p)}</p>`).join('');
