@@ -202,15 +202,15 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent)}
 .project-dialog .button-dark+.button-dark{margin-left:10px;}
 
 
-/* Skills page: centered layout, compact spacing, single category headings */
+/* Skills page: compact skill badges and independently flowing intact categories */
 .skills-section{padding-block:58px 64px;}
 .skills-section>.section-heading{display:flex;justify-content:center;align-items:center;gap:14px;margin:0 auto;text-align:center;}
 .skills-section>.section-heading>div:last-child{text-align:center;}
 .skills-section .section-heading h2{color:var(--dark);}
-.skills-grid{width:min(100%,1040px);margin:30px auto 0;padding-top:22px;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 36px;text-align:center;}
-.skill-group{display:flex;flex-direction:column;align-items:center;}
-.skill-group h3{margin:0 0 12px;color:var(--dark);font-size:1.15rem;}
-.skills-grid .skill-pills{justify-content:center;gap:8px;}
-.skills-grid .skill-pill{min-height:42px;padding:5px 9px;gap:7px;}
-.skills-grid .skill-pill img{width:26px;height:26px;flex-basis:26px;}
-@media(max-width:780px){.skills-section{padding-block:44px 48px;}.skills-grid{grid-template-columns:1fr;gap:22px;margin-top:22px;padding-top:18px;}}
+.skills-grid{display:block;width:min(100%,1040px);margin:30px auto 0;padding-top:22px;column-count:2;column-gap:36px;text-align:center;}
+.skills-grid .skill-group{display:flex;flex-direction:column;align-items:center;break-inside:avoid;page-break-inside:avoid;margin:0 0 24px;padding:0;}
+.skill-group h3{margin:0 0 10px;color:var(--dark);font-size:1.15rem;}
+.skills-grid .skill-pills{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px;}
+.skills-grid .skill-pill{display:inline-flex;min-height:38px;padding:4px 6px;gap:5px;margin:0;}
+.skills-grid .skill-pill img{width:25px;height:25px;flex:0 0 25px;}
+@media(max-width:780px){.skills-section{padding-block:44px 48px;}.skills-grid{column-count:1;column-gap:0;margin-top:22px;padding-top:18px;}.skills-grid .skill-group{margin-bottom:20px;}}
