@@ -26,5 +26,74 @@
     "Energy Audit & Management",
     "Energy in Built Environment",
     "Energy Engineering Simulation I (Ansys) & II (Design Builder)"
+  ],
+  "academicRecord": [
+    {
+      "label": "CGPA",
+      "value": "3.27 / 4.00"
+    },
+    {
+      "label": "Average CGPA — last two years",
+      "value": "3.53 / 4.00",
+      "note": "Based on 80 credits"
+    },
+    {
+      "label": "Best Term GPA",
+      "value": "3.69 / 4.00"
+    }
+  ],
+  "courseGroups": [
+    {
+      "category": "Energy & Thermal Engineering",
+      "courses": [
+        "Thermodynamics",
+        "Fluid Mechanics",
+        "Heat and Mass Transfer",
+        "Thermo-Fluid Devices"
+      ]
+    },
+    {
+      "category": "Fuels & Process Engineering",
+      "courses": [
+        "Fuels and Engine Combustion",
+        "Petroleum and Natural Gas Processing",
+        "Hydrogen and Fuel Cells"
+      ]
+    },
+    {
+      "category": "Renewable & Sustainable Energy",
+      "courses": [
+        "Solar Thermal Engineering",
+        "Solar Photovoltaic Systems",
+        "Bio and Wind Energy Engineering",
+        "Energy Storage Systems",
+        "Nuclear Power Engineering"
+      ]
+    },
+    {
+      "category": "Simulation Courses",
+      "courses": [
+        "Energy Engineering Simulation I (Ansys) & II (Design Builder)"
+      ]
+    },
+    {
+      "category": "Power & Energy Systems",
+      "courses": [
+        "Electrical Circuits and Electronics",
+        "Electrical Machines",
+        "Power Electronics",
+        "Power System Engineering",
+        "Instrumentation and Control",
+        "Power Plant Engineering"
+      ]
+    },
+    {
+      "category": "Building Energy & Management",
+      "courses": [
+        "Energy Audit & Management",
+        "HVAC&R System Design",
+        "Energy in Built Environment"
+      ]
+    }
   ]
 }

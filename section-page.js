@@ -13,8 +13,9 @@
       window.PORTFOLIO_EDIT_TEXT={};try{window.PORTFOLIO_EDIT_TEXT.interface=await json('site-interface');}catch(_){}
       if(section==='education'){
         const e=d.education;$('education-degree').textContent=e.degree;$('education-school').textContent=e.school;
-        $('education-period').textContent=e.period;$('education-cgpa').textContent=e.cgpa;$('education-recent').textContent=e.recentGpa;
-        $('course-grid').innerHTML=e.courses.map(x=>'<span>'+esc(x)+'</span>').join('');
+        $('education-period').textContent=e.period;
+        $('academic-record-grid').innerHTML=e.academicRecord.map((item,index)=>'<article class="academic-record-item"><span>0'+(index+1)+' / '+esc(item.label)+'</span><strong>'+esc(item.value)+'</strong>'+(item.note?'<p>'+esc(item.note)+'</p>':'')+'</article>').join('');
+        $('course-group-grid').innerHTML=e.courseGroups.map((group,index)=>'<article class="course-group"><div class="course-group-index">0'+(index+1)+' /</div><h3>'+esc(group.category)+'</h3><ul>'+group.courses.map(course=>'<li>'+esc(course)+'</li>').join('')+'</ul></article>').join('');
         $('interests-list').innerHTML=interestItems.map((item,index)=>`<a class="interest-row" href="index.html#projects"><span class="interest-number">0${index+1}</span><h3>${esc(item.name)}</h3><p>${esc(item.detail)}</p><span class="interest-arrow" aria-hidden="true">↗</span></a>`).join('');
       }
       if(section==='publications'){
