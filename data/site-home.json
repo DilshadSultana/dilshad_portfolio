@@ -1,7 +1,7 @@
 {
   "navHome": "Home",
   "navAbout": "About",
-  "navResearch": "Research",
+  "navResearch": "Interests",
   "navPublications": "Publications",
   "navProjects": "Projects",
   "navExperience": "Experience",
@@ -13,12 +13,12 @@
   "heroMetaBottom": "KUET · Bangladesh",
   "editorLink": "Edit portfolio",
   "heroPortraitAlt": "Dilshad Sultana holding a university farewell recognition award",
-  "heroFirstButton": "Explore my research",
+  "heroFirstButton": "Explore my projects",
   "heroSecondButton": "Get in touch",
-  "ticker1": "Nuclear energy",
-  "ticker2": "Small modular reactors",
-  "ticker3": "Reactor safety analysis",
-  "ticker4": "Computational modelling",
-  "ticker5": "Hybrid energy systems",
-  "ticker6": "Solar energy"
+  "ticker1": "Renewable energy",
+  "ticker2": "Energy efficiency",
+  "ticker3": "Sustainable fuels",
+  "ticker4": "Power systems",
+  "ticker5": "Energy storage",
+  "ticker6": "Thermal systems"
 }
