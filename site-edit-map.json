@@ -378,6 +378,16 @@
         "key": "intro",
         "selector": "#contact .contact-copy",
         "mode": "whole"
+      },
+      {
+        "key": "emailButton",
+        "selector": "#email-link",
+        "mode": "direct0"
+      },
+      {
+        "key": "linksHeading",
+        "selector": "#contact .contact-card .tiny-label",
+        "mode": "whole"
       }
     ],
     "footer": [
