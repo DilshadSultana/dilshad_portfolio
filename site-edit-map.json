@@ -12,11 +12,6 @@
         "mode": "whole"
       },
       {
-        "key": "navResearch",
-        "selector": ".site-nav a[href=\"interests.html\"]",
-        "mode": "whole"
-      },
-      {
         "key": "navPublications",
         "selector": ".site-nav a[href=\"publications.html\"]",
         "mode": "whole"
