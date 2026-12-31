@@ -83,26 +83,6 @@
     "link": "https://drive.google.com/file/d/1_4CZL1O2CLvT1tYv-bUiv1IL83juDs8W/view?usp=drive_link"
   },
   {
-    "title": "VVER-1200 LOCA and Station Blackout Scenarios",
-    "kind": "Simulation",
-    "topic": "Power generation",
-    "year": "2025",
-    "featured": true,
-    "summary": "Group coursework comparing selected hot-leg and cold-leg LOCA cases under station blackout conditions using the PCTRAN VVER-1200 simulator.",
-    "approach": "Compared two break sizes and two break locations over the reported 300 s simulation period, using the group's PCTRAN outputs and post-processed results.",
-    "outcome": "The group report records differences in fuel and cladding temperatures and reported core-melt onset across the four cases. Results are limited to the stated PCTRAN scenarios and have not been independently validated.",
-    "metric": "PCTRAN VVER-1200",
-    "metricLabel": "Group coursework · ESE 4214",
-    "tools": [
-      "PCTRAN",
-      "Transient analysis",
-      "Nuclear power engineering"
-    ],
-    "visual": "cycle",
-    "image": "assets/uploads/Screenshot 2026-09-07 223507.png",
-    "link": "https://drive.google.com/file/d/1ee5vVQWknkEaee385iCddmZuC2j6Rpe2/view?usp=drive_link"
-  },
-  {
     "title": "Heat- and smoke-sensor fire alarm prototype",
     "kind": "Project",
     "topic": "Electronics",
