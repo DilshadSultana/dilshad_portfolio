@@ -172,3 +172,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent)}
  .course-group{padding:15px 8px 17px;}
  .interests-section{padding-block:40px 48px;}
 }
+
+
+/* Skill logos: preserve the existing groups and labels while adding compact icons. */
+.skills-grid .skill-pills{align-items:center;gap:10px;}
+.skills-grid .skill-pill{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:7px 11px;background:#f8f7f2;border:1px solid var(--line);color:#52645a;font-size:.78rem;line-height:1.25;}
+.skills-grid .skill-pill img{display:block;width:30px;height:30px;object-fit:contain;flex:0 0 30px;}
+.skills-grid .skill-pill>span{font:inherit;letter-spacing:0;text-transform:none;color:inherit;}
+@media(max-width:480px){.skills-grid .skill-pill{min-height:44px;padding:6px 9px;gap:7px;font-size:.74rem;}.skills-grid .skill-pill img{width:26px;height:26px;flex-basis:26px;}}
