@@ -1,22 +1,22 @@
 [
   {
-    "name": "Nuclear Energy and Small Modular Reactors",
-    "detail": "SMR system performance, reactor-physics modelling, reactor safety and transient analysis. Current primary graduate-research direction."
+    "name": "Renewable Energy and Energy Storage",
+    "detail": "Solar photovoltaic applications, battery-based storage, hybrid energy systems and evaluation of energy performance."
   },
   {
-    "name": "Hybrid Energy Systems and Renewable Integration",
-    "detail": "System-level integration of nuclear and renewable generation, energy storage and flexible power systems."
+    "name": "Sustainable Fuels and Bioenergy",
+    "detail": "Biodiesel production from non-edible feedstocks, fuel processing, characterization and process-variable assessment."
   },
   {
-    "name": "Reactor Modelling and Computational Analysis",
-    "detail": "Monte Carlo neutron transport, point kinetics, fuel-pin thermal modelling and simulation-based system studies."
+    "name": "Building Energy Performance and Efficiency",
+    "detail": "Building-energy simulation, glazing performance, solar heat gains, cooling demand and energy-efficient design."
   },
   {
-    "name": "Solar Energy and Experimental Applications",
-    "detail": "Photovoltaic systems, portable energy storage, prototype development and experimental performance evaluation."
+    "name": "Thermal and Power Systems",
+    "detail": "Thermodynamics, heat transfer, power generation, energy conversion and system-level performance analysis."
   },
   {
-    "name": "Biofuels and Sustainable Fuel Conversion",
-    "detail": "Biodiesel production from non-edible feedstocks, process variables and fuel-property characterization."
+    "name": "Computational Modelling and Engineering Analysis",
+    "detail": "Python, MATLAB/Simulink, engineering simulation, data analysis and visualization to assess engineering systems."
   }
 ]
