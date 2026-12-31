@@ -3,12 +3,13 @@
   const section = document.body.dataset.section;
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const safeUrl = value => {const x=String(value||'').trim();return /^(https?:\/\/|mailto:|\\.\/|\/|assets\/)/i.test(x)?esc(x):'';};
+  const safeUrl = value => {const x=String(value||'').trim();return (x.startsWith('https://')||x.startsWith('http://')||x.startsWith('mailto:')||x.startsWith('./')||x.startsWith('/')||x.startsWith('assets/'))?esc(x):'';};
   const pageFiles = {education:['education'],projects:['projects'],publications:['publications'],experience:['experience','training'],skills:['skills'],recognition:['recognition']};
   async function json(path){const r=await fetch('data/'+path+'.json',{cache:'no-cache'});if(!r.ok)throw new Error(path+' data unavailable');return r.json();}
   async function load(){
     try{
       const keys=pageFiles[section];const values=await Promise.all(keys.map(json));const d=Object.fromEntries(keys.map((k,i)=>[k,values[i]]));
+      window.PORTFOLIO_EDIT_TEXT={};try{window.PORTFOLIO_EDIT_TEXT.interface=await json('site-interface');}catch(_){}
       if(section==='education'){
         const e=d.education;$('education-degree').textContent=e.degree;$('education-school').textContent=e.school;
         $('education-period').textContent=e.period;$('education-cgpa').textContent=e.cgpa;$('education-recent').textContent=e.recentGpa;
@@ -25,9 +26,7 @@
       if(section==='recognition')$('recognition-grid').innerHTML=d.recognition.map((x,i)=>'<div class="recognition-card"><span class="recognition-num">0'+(i+1)+' <i>✳</i></span><h3>'+esc(x.title)+'</h3><p>'+esc(x.detail)+'</p><span class="recognition-year">'+esc(x.year)+'</span></div>').join('');
       if(section==='projects')renderProjects(d.projects);
       const editKeys=[section, ...(section==='recognition'?['achievements']:[])];
-      window.PORTFOLIO_EDIT_TEXT={};
       await Promise.all([...new Set(editKeys)].map(async k=>{try{const v=await json('site-'+k);window.PORTFOLIO_EDIT_TEXT[k]=v;}catch(_){}}));
-      try{window.PORTFOLIO_EDIT_TEXT.interface=await json('site-interface');}catch(_){}
       try{window.PORTFOLIO_EDIT_FONTS=await json('site-fonts');}catch(_){window.PORTFOLIO_EDIT_FONTS={styles:[]};}
       const editor=document.createElement('script');editor.src='site-editability.js';document.body.append(editor);
     }catch(error){console.error(error);const main=document.querySelector('main');if(main)main.insertAdjacentHTML('beforeend','<p role="alert">This section is temporarily unavailable. Please return to the homepage.</p>');}
