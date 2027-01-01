@@ -23,10 +23,10 @@
         $('publication-list').innerHTML=d.publications.map((p,i)=>'<article class="publication-row"><div class="publication-num">0'+(i+1)+'</div><div><p class="publication-type">'+esc(p.type)+' · '+esc(p.year)+'</p><h3>'+esc(p.title)+'</h3><p class="publication-note">'+esc(p.note)+'</p>'+(safeUrl(p.link)?'<a class="publication-resource" href="'+safeUrl(p.link)+'" target="_blank" rel="noopener noreferrer">View document ↗</a>':'')+'</div><span class="status-pill">'+esc(p.status)+'</span></article>').join('');
       }
       if(section==='experience'){
-        $('experience-list').innerHTML=d.experience.map(x=>'<article class="experience-item"><div class="experience-year">'+esc(x.year)+'</div><h3>'+esc(x.role)+'</h3><strong>'+esc(x.place)+'</strong><p>'+esc(x.description)+'</p></article>').join('');
+        $('experience-list').innerHTML=d.experience.map(x=>'<article class="exposure-card"><div class="exposure-image" role="img" aria-label="Image to be added"><span>Image to be added</span></div><div class="exposure-card-body"><span class="exposure-meta">'+esc(x.year)+'</span><h3>'+esc(x.role)+'</h3><strong>'+esc(x.place)+'</strong><p>'+esc(x.description)+'</p><div class="exposure-resources"><span>Report · link to be added</span><span>Certificate · link to be added</span></div></div></article>').join('');
       }
       if(section==='training'){
-        $('training-list').innerHTML=d.training.map(x=>'<article class="training-item"><span>'+esc(x.year)+' · '+esc(x.detail)+'</span><h3>'+esc(x.name)+'</h3><p>'+esc(x.source)+'</p></article>').join('');
+        $('training-list').innerHTML=d.training.map(x=>'<article class="exposure-card"><div class="exposure-image" role="img" aria-label="Image to be added"><span>Image to be added</span></div><div class="exposure-card-body"><span class="exposure-meta">'+esc(x.year)+' · '+esc(x.detail)+'</span><h3>'+esc(x.name)+'</h3><strong>'+esc(x.source)+'</strong>'+(x.description?'<p>'+esc(x.description)+'</p>':'')+'<div class="exposure-resources"><span>Report · link to be added</span><span>Certificate · link to be added</span></div></div></article>').join('');
       }
       if(section==='skills'){
         const logoBase='https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/';
