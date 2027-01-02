@@ -252,8 +252,8 @@ body[data-section="training"] .training-category-grid{display:grid;grid-template
 @media(max-width:720px){body[data-section="training"] .training-category{margin-bottom:42px;}body[data-section="training"] .training-category-grid{grid-template-columns:1fr;gap:25px;}}
 
 
-/* ECA and Training Exposures: stack categories vertically; keep each category's
-   entries in one horizontal, scrollable row. No other pages are affected. */
+/* ECA and Training Exposures: two entries per row, with the third
+   entry wrapping to the next row; align all entry text to the left. */
 body[data-section="experience"] .eca-layout #experience-list,
 body[data-section="training"] .training-layout #training-list{
   display:block;
@@ -266,25 +266,61 @@ body[data-section="training"] .training-category{
 body[data-section="experience"] .eca-category-grid,
 body[data-section="training"] .training-category-grid{
   display:grid;
-  grid-auto-flow:column;
-  grid-auto-columns:minmax(0,calc((100% - 28px)/2));
-  grid-template-columns:none;
-  gap:28px;
-  overflow-x:auto;
-  overscroll-behavior-x:contain;
-  scroll-snap-type:x proximity;
-  padding:0 0 12px;
-  scrollbar-width:thin;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-auto-flow:row;
+  grid-auto-columns:auto;
+  gap:30px 28px;
+  overflow:visible;
+  scroll-snap-type:none;
+  padding:0;
 }
 body[data-section="experience"] .eca-category-grid>.exposure-card,
 body[data-section="training"] .training-category-grid>.exposure-card{
   min-width:0;
-  scroll-snap-align:start;
+  scroll-snap-align:none;
+}
+body[data-section="training"] .training-exposures-page .section-heading{
+  display:flex;
+  justify-content:flex-start;
+  align-items:flex-start;
+  text-align:left;
+}
+body[data-section="training"] .training-exposures-page .section-index{
+  text-align:left;
+  padding:0;
+}
+body[data-section="training"] .training-exposures-page .section-heading h2{
+  margin:0;
+}
+body[data-section="training"] .training-exposures-page .training-layout,
+body[data-section="training"] .training-exposures-page .training-list,
+body[data-section="training"] .training-exposures-page .training-category,
+body[data-section="training"] .training-exposures-page .training-category-heading,
+body[data-section="training"] .training-exposures-page .exposure-card,
+body[data-section="training"] .training-exposures-page .exposure-card-body,
+body[data-section="training"] .training-exposures-page .exposure-card h3,
+body[data-section="training"] .training-exposures-page .exposure-card strong,
+body[data-section="training"] .training-exposures-page .exposure-card p,
+body[data-section="training"] .training-exposures-page .exposure-meta,
+body[data-section="training"] .training-exposures-page .exposure-resources{
+  text-align:left;
+}
+body[data-section="training"] .training-exposures-page .exposure-card p{
+  margin-left:0;
+  margin-right:0;
 }
 @media(max-width:720px){
   body[data-section="experience"] .eca-category-grid,
   body[data-section="training"] .training-category-grid{
-    grid-auto-columns:minmax(0,88%);
-    gap:18px;
+    grid-template-columns:1fr;
+    gap:25px;
+  }
+  body[data-section="experience"] .eca-category,
+  body[data-section="training"] .training-category{
+    margin-bottom:42px;
+  }
+  body[data-section="experience"] .exposure-image,
+  body[data-section="training"] .exposure-image{
+    aspect-ratio:1.75/1;
   }
 }
