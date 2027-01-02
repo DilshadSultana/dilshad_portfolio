@@ -324,3 +324,52 @@ body[data-section="training"] .training-exposures-page .exposure-card p{
     aspect-ratio:1.75/1;
   }
 }
+
+
+/* Homepage introduction: align section number with its heading and use the
+   full content width for the paragraph without a divider above it. */
+.about-section .section-heading{
+  display:grid;
+  grid-template-columns:55px minmax(0,1fr);
+  justify-content:start;
+  align-items:start;
+  gap:26px;
+  margin:0;
+  text-align:left;
+}
+.about-section .section-index{
+  padding-top:8px;
+  text-align:left;
+}
+.about-section .section-heading h2{
+  margin:0;
+}
+.about-section .about-body{
+  display:block;
+  width:100%;
+  max-width:none;
+  margin-top:42px;
+  padding-top:0;
+  border-top:0;
+}
+.about-section .about-copy{
+  width:100%;
+  max-width:none;
+  font-size:1rem;
+  line-height:1.85;
+}
+.about-section .about-copy p{
+  max-width:none;
+}
+@media(max-width:780px){
+  .about-section .section-heading{
+    grid-template-columns:28px minmax(0,1fr);
+    gap:13px;
+  }
+  .about-section .section-index{
+    padding-top:5px;
+  }
+  .about-section .about-body{
+    margin-top:30px;
+  }
+}
