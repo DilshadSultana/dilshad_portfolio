@@ -23,7 +23,16 @@
         $('publication-list').innerHTML=d.publications.map((p,i)=>'<article class="publication-row"><div class="publication-num">0'+(i+1)+'</div><div><p class="publication-type">'+esc(p.type)+' · '+esc(p.year)+'</p><h3>'+esc(p.title)+'</h3><p class="publication-note">'+esc(p.note)+'</p>'+(safeUrl(p.link)?'<a class="publication-resource" href="'+safeUrl(p.link)+'" target="_blank" rel="noopener noreferrer">View document ↗</a>':'')+'</div><span class="status-pill">'+esc(p.status)+'</span></article>').join('');
       }
       if(section==='experience'){
-        $('experience-list').innerHTML=d.experience.map(x=>'<article class="exposure-card"><div class="exposure-image" role="img" aria-label="Image to be added"><span>Image to be added</span></div><div class="exposure-card-body"><span class="exposure-meta">'+esc(x.year)+'</span><h3>'+esc(x.role)+'</h3><strong>'+esc(x.place)+'</strong><p>'+esc(x.description)+'</p><div class="exposure-resources"><span>Report · link to be added</span><span>Certificate · link to be added</span></div></div></article>').join('');
+        const card=x=>'<article class="exposure-card"><div class="exposure-image" role="img" aria-label="Image to be added"><span>Image to be added</span></div><div class="exposure-card-body">'+(x.year?'<span class="exposure-meta">'+esc(x.year)+'</span>':'')+(x.role?'<h3>'+esc(x.role)+'</h3>':'<h3 class="eca-placeholder-title">Title to be added</h3>')+(x.place?'<strong>'+esc(x.place)+'</strong>':'')+(x.description?'<p>'+esc(x.description)+'</p>':'<p class="eca-placeholder-copy">Text to be added</p>')+'<div class="exposure-resources"><span>Report · link to be added</span><span>Certificate · link to be added</span></div></div></article>';
+        const categories=[
+          {title:'Business and Entrepreneurial Experience',items:d.experience.filter(x=>x.role==='Practical business experience')},
+          {title:'Club Activities',items:d.experience.filter(x=>x.role==='Treasurer'||x.role==='Assistant Cultural Secretary')},
+          {title:'Debate and Public Speaking',items:d.experience.filter(x=>x.role==='NDF BD Chittagong Divisional Debate Festival')},
+          {title:'Professional and Academic Engagement',items:Array.from({length:3},()=>({placeholder:true}))},
+          {title:'Sports',items:Array.from({length:3},()=>({placeholder:true}))},
+          {title:'Volunteer Activities',items:[]}
+        ];
+        $('experience-list').innerHTML=categories.map((group,index)=>'<section class="eca-category" aria-labelledby="eca-category-'+index+'"><h3 class="eca-category-heading" id="eca-category-'+index+'">'+esc(group.title)+'</h3>'+(group.items.length?'<div class="eca-category-grid">'+group.items.map(card).join('')+'</div>':'')+'</section>').join('');
       }
       if(section==='training'){
         $('training-list').innerHTML=d.training.map(x=>'<article class="exposure-card"><div class="exposure-image" role="img" aria-label="Image to be added"><span>Image to be added</span></div><div class="exposure-card-body"><span class="exposure-meta">'+esc(x.year)+' · '+esc(x.detail)+'</span><h3>'+esc(x.name)+'</h3><strong>'+esc(x.source)+'</strong>'+(x.description?'<p>'+esc(x.description)+'</p>':'')+'<div class="exposure-resources"><span>Report · link to be added</span><span>Certificate · link to be added</span></div></div></article>').join('');
