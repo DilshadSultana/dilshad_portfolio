@@ -555,3 +555,51 @@ body:not([data-section]) .site-footer{min-height:68px;}
   .beyond-academia-description-row{flex-direction:column;gap:10px;}
   .beyond-academia-link{align-self:flex-end;}
 }
+
+/* Further homepage spacing reduction only — no copy, colour, font, or layout edits. */
+@media(min-width:781px){
+  body:not([data-section]) .hero-stage{min-height:620px;}
+  body:not([data-section]) .hero-stage-inner{margin-top:12px;}
+}
+body:not([data-section]) .hero-intro{margin-top:17px;}
+body:not([data-section]) .hero-availability{margin-top:12px;}
+body:not([data-section]) .ticker-track{padding-block:9px;}
+body:not([data-section]) .about-section{padding-block:44px 48px;}
+body:not([data-section]) .about-section .about-body{margin-top:18px;}
+body:not([data-section]) .about-section .stats-grid{margin-top:24px;padding-top:15px;}
+body:not([data-section]) .contact-section{padding-block:48px 52px;}
+body:not([data-section]) .contact-inner{gap:32px;}
+body:not([data-section]) .contact-copy{margin-block:14px;}
+body:not([data-section]) .contact-card{padding:16px;}
+body:not([data-section]) .contact-link-list{margin-top:10px;}
+body:not([data-section]) .contact-link-list a{padding-block:9px;}
+body:not([data-section]) .contact-bottom{margin-top:12px;}
+body:not([data-section]) .site-footer{min-height:56px;}
+.beyond-academia-section{padding-block:18px 20px;}
+.beyond-academia-title{margin-bottom:8px;}
+.beyond-academia-content{padding-top:9px;}
+.beyond-academia-description-row{gap:16px;}
+
+@media(max-width:780px){
+  body:not([data-section]) .hero-stage{padding-bottom:26px;}
+  body:not([data-section]) .hero-stage-inner{margin-top:12px;}
+  body:not([data-section]) .hero-portrait-wrap{margin-top:10px;}
+  body:not([data-section]) .hero-copy-bottom{margin-top:12px;}
+  body:not([data-section]) .hero-intro{margin-top:14px;}
+  body:not([data-section]) .hero-availability{margin-top:10px;}
+  body:not([data-section]) .about-section{padding-block:34px 38px;}
+  body:not([data-section]) .about-section .about-body{margin-top:15px;}
+  body:not([data-section]) .about-section .stats-grid{margin-top:18px;padding-top:12px;}
+  body:not([data-section]) .contact-section{padding-block:38px 40px;}
+  body:not([data-section]) .contact-inner{gap:22px;}
+  body:not([data-section]) .contact-copy{margin-block:12px;}
+  body:not([data-section]) .contact-card{padding:14px;}
+  body:not([data-section]) .contact-bottom{margin-top:12px;}
+  body:not([data-section]) .site-footer{min-height:48px;}
+  .beyond-academia-section{padding-block:16px 18px;}
+  .beyond-academia-content{padding-top:8px;}
+}
+@media(max-width:520px){
+  body:not([data-section]) .site-footer{padding-block:14px;}
+  .beyond-academia-description-row{gap:8px;}
+}
