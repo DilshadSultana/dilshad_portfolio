@@ -23,19 +23,36 @@
         $('publication-list').innerHTML=d.publications.map((p,i)=>'<article class="publication-row"><div class="publication-num">0'+(i+1)+'</div><div><p class="publication-type">'+esc(p.type)+' · '+esc(p.year)+'</p><h3>'+esc(p.title)+'</h3><p class="publication-note">'+esc(p.note)+'</p>'+(safeUrl(p.link)?'<a class="publication-resource" href="'+safeUrl(p.link)+'" target="_blank" rel="noopener noreferrer">View document ↗</a>':'')+'</div><span class="status-pill">'+esc(p.status)+'</span></article>').join('');
       }
       if(section==='experience'){
-        const card=x=>'<article class="exposure-card"><div class="exposure-image" role="img" aria-label="Image to be added"><span>Image to be added</span></div><div class="exposure-card-body">'+(x.year?'<span class="exposure-meta">'+esc(x.year)+'</span>':'')+(x.role?'<h3>'+esc(x.role)+'</h3>':'<h3 class="eca-placeholder-title">Title to be added</h3>')+(x.place?'<strong>'+esc(x.place)+'</strong>':'')+(x.description?'<p>'+esc(x.description)+'</p>':'<p class="eca-placeholder-copy">Text to be added</p>')+'<div class="exposure-resources"><span>Report · link to be added</span><span>Certificate · link to be added</span></div></div></article>';
+        const imageBase='IMAGES%20eca%20training/';
+        const image=(name)=>imageBase+encodeURIComponent(name).replace(/%2F/g,'/');
+        const card=(x)=>'<article class="exposure-card">'+(x.images?.length?'<div class="exposure-image'+(x.images.length>1?' exposure-image-gallery':'')+'" aria-label="'+esc(x.title||x.role||'Activity images')+'">'+x.images.map(name=>'<img src="'+image(name)+'" alt="'+esc(x.title||x.role||'Activity photo')+'" loading="lazy">').join('')+'</div>':'')+'<div class="exposure-card-body">'+(x.year?'<span class="exposure-meta">'+esc(x.year)+'</span>':'')+'<h3>'+esc(x.title||x.role)+'</h3>'+(x.place?'<strong>'+esc(x.place)+'</strong>':'')+(x.description?'<p>'+esc(x.description)+'</p>':'')+'</div></article>';
+        const entries=d.experience;
+        const business=entries.find(x=>x.role==='Practical business experience');
+        const assistant=entries.find(x=>x.role==='Assistant Cultural Secretary');
+        const treasurer=entries.find(x=>x.role==='Treasurer');
+        const debate=entries.find(x=>x.role==='NDF BD Chittagong Divisional Debate Festival');
         const categories=[
-          {title:'Business and Entrepreneurial Experience',items:d.experience.filter(x=>x.role==='Practical business experience')},
-          {title:'Club Activities',items:d.experience.filter(x=>x.role==='Treasurer'||x.role==='Assistant Cultural Secretary')},
-          {title:'Debate and Public Speaking',items:d.experience.filter(x=>x.role==='NDF BD Chittagong Divisional Debate Festival')},
-          {title:'Professional and Academic Engagement',items:Array.from({length:3},()=>({placeholder:true}))},
-          {title:'Sports',items:Array.from({length:3},()=>({placeholder:true}))},
-          {title:'Volunteer Activities',items:[]}
+          {title:'Business and Entrepreneurial Experience',items:business?[{...business,images:[]}]:[]},
+          {title:'Club Activities',items:[...(assistant?[{...assistant,images:['GCAK.jpg']}]:[]),...(treasurer?[{...treasurer,images:['tresurer.jpg']}]:[])]},
+          {title:'Debate and Public Speaking',items:debate?[{...debate,images:['NDF.png','CREST.jpg']}]:[]},
+          {title:'Professional and Academic Engagement',items:[{title:'Professional and Academic Engagement',images:['SEMINAR 1.jpg','SEMI 2.png','SEMI 3.jpg']}]},
+          {title:'Sports',items:[{title:'Sports Activities',images:['SPORT.jpg','SPORT 2.jpg']}]},
+          {title:'Volunteer Activities',items:[{title:'Volunteer Activities',images:['VOLUNTEER.jpg']}]}
         ];
         $('experience-list').innerHTML=categories.map((group,index)=>'<section class="eca-category" aria-labelledby="eca-category-'+index+'"><h3 class="eca-category-heading" id="eca-category-'+index+'">'+esc(group.title)+'</h3>'+(group.items.length?'<div class="eca-category-grid">'+group.items.map(card).join('')+'</div>':'')+'</section>').join('');
       }
       if(section==='training'){
-        const card=x=>'<article class="exposure-card"><div class="exposure-image" role="img" aria-label="Image to be added"><span>Image to be added</span></div><div class="exposure-card-body">'+(x.year||x.detail?'<span class="exposure-meta">'+[x.year,x.detail].filter(Boolean).map(esc).join(' · ')+'</span>':'')+'<h3>'+esc(x.name)+'</h3><strong>'+esc(x.source)+'</strong>'+(x.description?'<p>'+esc(x.description)+'</p>':'')+'<div class="exposure-resources"><span>Report · link to be added</span><span>Certificate · link to be added</span></div></div></article>';
+        const imageBase='IMAGES%20eca%20training/';
+        const image=(name)=>imageBase+encodeURIComponent(name).replace(/%2F/g,'/');
+        const imageMap={
+          'Industrial Attachment · 7 days':['ATTACHMENT (2).jpg'],
+          'Atomic Energy Research Establishment (AERE)':['atomic.jpg'],
+          'HAMKO Company and Abdullah Battery Company Limited':['HAMKO.jpg'],
+          'Data Analysis with Python and MATLAB':['EDGE.png'],
+          'Occupational Safety, Health and Environment Management':['OCCUPATION.jpg'],
+          'Environment Policy, Green Education, Leadership & Communication':['ENVIORNMENT.jpg']
+        };
+        const card=x=>'<article class="exposure-card"><div class="exposure-image"><img src="'+image(imageMap[x.name]?.[0]||'')+'" alt="'+esc(x.name)+'" loading="lazy"></div><div class="exposure-card-body">'+(x.year||x.detail?'<span class="exposure-meta">'+[x.year,x.detail].filter(Boolean).map(esc).join(' · ')+'</span>':'')+'<h3>'+esc(x.name)+'</h3><strong>'+esc(x.source)+'</strong>'+(x.description?'<p>'+esc(x.description)+'</p>':'')+'</div></article>';
         const categories=['Industrial Attachment','Industrial Visits','Training'];
         $('training-list').innerHTML=categories.map((category,index)=>{
           const items=d.training.filter(x=>x.category===category);
