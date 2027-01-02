@@ -34,9 +34,9 @@
         const categories=[
           {title:'Business and Entrepreneurial Experience',items:business?[{...business,images:[]}]:[]},
           {title:'Club Activities',items:[...(assistant?[{...assistant,images:['GCAK.jpg']}]:[]),...(treasurer?[{...treasurer,images:['tresurer.jpg']}]:[])]},
-          {title:'Debate and Public Speaking',items:debate?[{...debate,images:['NDF.png','CREST.jpg']}]:[]},
+          {title:'Debate and Public Speaking',items:debate?[{...debate,images:['NDF.png','CREST.jpg'],uncropped:true}]:[]},
           {title:'Professional and Academic Engagement',items:[{images:['SEMINAR 1.jpg'],uncropped:true},{images:['SEMI 2.png'],uncropped:true},{images:['SEMI 3.jpg'],uncropped:true}]},
-          {title:'Sports',items:[{title:'Sports Activities',images:['SPORT.jpg'],uncropped:true},{title:'Sports Activities',images:['SPORT 2.jpg'],uncropped:true}]},
+          {title:'Sports',items:[{title:'Sports Activities',images:['SPORT.jpg','SPORT 2.jpg'],uncropped:true}]},
           {title:'Volunteer Activities',items:[{title:'Volunteer Activities',images:['VOLUNTEER.jpg'],uncropped:true}]}
         ];
         $('experience-list').innerHTML=categories.map((group,index)=>'<section class="eca-category" aria-labelledby="eca-category-'+index+'"><h3 class="eca-category-heading" id="eca-category-'+index+'">'+esc(group.title)+'</h3>'+(group.items.length?'<div class="eca-category-grid">'+group.items.map(card).join('')+'</div>':'')+'</section>').join('');
