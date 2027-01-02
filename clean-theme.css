@@ -232,3 +232,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent)}
 .exposure-resources{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
 .exposure-resources span{display:inline-block;padding:9px 12px;border:1px solid rgba(255,255,255,.28);color:#d9e2da;font-size:.72rem;line-height:1.3;}
 @media(max-width:720px){.eca-layout #experience-list,.training-layout #training-list{grid-template-columns:1fr;gap:27px;}.exposure-image{aspect-ratio:1.75/1;}}
+
+
+/* ECA page category hierarchy and blank entry slots — scoped to ECA only. */
+body[data-section="experience"] .eca-category{margin:0 0 54px;}
+body[data-section="experience"] .eca-category:last-child{margin-bottom:0;}
+body[data-section="experience"] .eca-category-heading{margin:0 0 22px;padding:0 0 13px;border-bottom:1px solid rgba(255,255,255,.28);color:#fff;font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.35rem,2.2vw,1.8rem);font-weight:600;line-height:1.25;letter-spacing:-.02em;}
+body[data-section="experience"] .eca-category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 28px;}
+body[data-section="experience"] .eca-placeholder-title{color:#d9e2da;font-weight:500;}
+body[data-section="experience"] .eca-placeholder-copy{color:#a6b5a7;}
+@media(max-width:720px){body[data-section="experience"] .eca-category{margin-bottom:42px;}body[data-section="experience"] .eca-category-grid{grid-template-columns:1fr;gap:25px;}}
