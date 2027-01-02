@@ -25,7 +25,7 @@
       if(section==='experience'){
         const imageBase='IMAGES%20eca%20training/';
         const image=(name)=>imageBase+encodeURIComponent(name).replace(/%2F/g,'/');
-        const card=(x)=>'<article class="exposure-card">'+(x.images?.length?'<div class="exposure-image'+(x.images.length>1?' exposure-image-gallery':'')+'" aria-label="'+esc(x.title||x.role||'Activity images')+'">'+x.images.map(name=>'<img src="'+image(name)+'" alt="'+esc(x.title||x.role||'Activity photo')+'" loading="lazy">').join('')+'</div>':'')+'<div class="exposure-card-body">'+(x.year?'<span class="exposure-meta">'+esc(x.year)+'</span>':'')+'<h3>'+esc(x.title||x.role)+'</h3>'+(x.place?'<strong>'+esc(x.place)+'</strong>':'')+(x.description?'<p>'+esc(x.description)+'</p>':'')+'</div></article>';
+        const card=(x)=>'<article class="exposure-card">'+(x.images?.length?'<div class="exposure-image'+(x.images.length>1?' exposure-image-gallery exposure-image-gallery-'+x.images.length:'')+'" aria-label="'+esc(x.title||x.role||'Activity images')+'">'+x.images.map(name=>'<img src="'+image(name)+'" alt="'+esc(x.title||x.role||'Activity photo')+'" loading="lazy">').join('')+'</div>':'')+'<div class="exposure-card-body">'+(x.year?'<span class="exposure-meta">'+esc(x.year)+'</span>':'')+'<h3>'+esc(x.title||x.role)+'</h3>'+(x.place?'<strong>'+esc(x.place)+'</strong>':'')+(x.description?'<p>'+esc(x.description)+'</p>':'')+'</div></article>';
         const entries=d.experience;
         const business=entries.find(x=>x.role==='Practical business experience');
         const assistant=entries.find(x=>x.role==='Assistant Cultural Secretary');
