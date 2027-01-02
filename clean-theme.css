@@ -37,11 +37,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent)}
 .hero-actions .plain-link{color:#fff;font-family:Georgia,'Times New Roman',serif;font-size:.91rem;font-weight:400}
 .hero-actions .plain-link:hover{color:#f3b3a9}
 .hero-availability{margin:28px 0 0;color:#d8e4da;font-size:.78rem;font-style:italic}
-/* Homepage hero scroll indicator: a plain white chevron; preserve placement. */
-.hero-scroll-indicator{position:absolute;z-index:5;left:50%;bottom:54px;display:grid;width:58px;height:58px;place-items:center;transform:translateX(-50%);color:#fff;background:transparent;border:0;border-radius:0;box-shadow:none;opacity:1;transition:opacity .2s;}
-.hero-scroll-indicator:hover{background:transparent;box-shadow:none;transform:translateX(-50%);opacity:.78;}
-.hero-scroll-indicator span{display:block;width:21px;height:21px;border-right:3px solid #fff;border-bottom:3px solid #fff;transform:translateY(-5px) rotate(45deg);}
+/* Homepage hero scroll indicator: a plain white chevron with subtle motion. */
+.hero-scroll-indicator{position:absolute;z-index:5;left:50%;bottom:54px;display:grid;width:58px;height:58px;place-items:center;transform:translateX(-50%);color:#fff;background:transparent;border:0;border-radius:0;box-shadow:none;opacity:1;}
+.hero-scroll-indicator:hover{background:transparent;box-shadow:none;transform:translateX(-50%);}
+.hero-scroll-indicator span{display:block;width:21px;height:21px;border-right:3px solid #fff;border-bottom:3px solid #fff;transform:translateY(-5px) rotate(45deg);animation:hero-chevron-nudge 2.8s ease-in-out infinite;}
 .hero-scroll-indicator:focus-visible{outline:2px solid #fff;outline-offset:2px;}
+@keyframes hero-chevron-nudge{
+  0%,100%{transform:translateY(-5px) rotate(45deg);opacity:1;}
+  50%{transform:translateY(1px) rotate(45deg);opacity:.78;}
+}
+@media(prefers-reduced-motion:reduce){.hero-scroll-indicator span{animation:none;}}
 @media(max-width:780px){.hero-scroll-indicator{bottom:54px;width:54px;height:54px;}}
 
 /* A quieter continuation of the same visual identity. */
