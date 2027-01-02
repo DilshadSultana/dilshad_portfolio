@@ -35,7 +35,12 @@
         $('experience-list').innerHTML=categories.map((group,index)=>'<section class="eca-category" aria-labelledby="eca-category-'+index+'"><h3 class="eca-category-heading" id="eca-category-'+index+'">'+esc(group.title)+'</h3>'+(group.items.length?'<div class="eca-category-grid">'+group.items.map(card).join('')+'</div>':'')+'</section>').join('');
       }
       if(section==='training'){
-        $('training-list').innerHTML=d.training.map(x=>'<article class="exposure-card"><div class="exposure-image" role="img" aria-label="Image to be added"><span>Image to be added</span></div><div class="exposure-card-body"><span class="exposure-meta">'+esc(x.year)+' · '+esc(x.detail)+'</span><h3>'+esc(x.name)+'</h3><strong>'+esc(x.source)+'</strong>'+(x.description?'<p>'+esc(x.description)+'</p>':'')+'<div class="exposure-resources"><span>Report · link to be added</span><span>Certificate · link to be added</span></div></div></article>').join('');
+        const card=x=>'<article class="exposure-card"><div class="exposure-image" role="img" aria-label="Image to be added"><span>Image to be added</span></div><div class="exposure-card-body">'+(x.year||x.detail?'<span class="exposure-meta">'+[x.year,x.detail].filter(Boolean).map(esc).join(' · ')+'</span>':'')+'<h3>'+esc(x.name)+'</h3><strong>'+esc(x.source)+'</strong>'+(x.description?'<p>'+esc(x.description)+'</p>':'')+'<div class="exposure-resources"><span>Report · link to be added</span><span>Certificate · link to be added</span></div></div></article>';
+        const categories=['Industrial Attachment','Industrial Visits','Training'];
+        $('training-list').innerHTML=categories.map((category,index)=>{
+          const items=d.training.filter(x=>x.category===category);
+          return '<section class="training-category" aria-labelledby="training-category-'+index+'"><h3 class="training-category-heading" id="training-category-'+index+'">'+esc(category)+'</h3><div class="training-category-grid">'+items.map(card).join('')+'</div></section>';
+        }).join('');
       }
       if(section==='skills'){
         const logoBase='https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/';
