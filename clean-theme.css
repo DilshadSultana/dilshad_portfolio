@@ -401,7 +401,10 @@ body[data-section="training"] .exposure-image img{
   min-height:0;
   object-fit:cover;
 }
-body[data-section="experience"] .exposure-image-gallery{
+body[data-section="experience"] .exposure-image-gallery-2{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+body[data-section="experience"] .exposure-image-gallery-3{
   grid-template-columns:repeat(3,minmax(0,1fr));
 }
 body[data-section="experience"] .exposure-image-gallery img{
