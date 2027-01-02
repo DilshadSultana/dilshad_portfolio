@@ -326,6 +326,12 @@ body[data-section="training"] .training-exposures-page .exposure-card p{
 }
 
 
+
+/* Homepage hero: move the portrait slightly left to clear the scroll chevron. */
+@media(min-width:781px){
+  .hero-portrait-wrap{transform:translateX(-18px);}
+}
+
 /* Homepage introduction: align section number with its heading and use the
    full content width for the paragraph without a divider above it. */
 .about-section .section-heading{
