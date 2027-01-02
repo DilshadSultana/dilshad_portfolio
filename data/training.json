@@ -1,31 +1,42 @@
 [
   {
+    "category": "Training",
     "name": "Data Analysis with Python and MATLAB",
     "source": "EDGE Training Program · ICT Division, Government of Bangladesh",
     "year": "2024",
     "detail": "80-hour training"
   },
   {
+    "category": "Training",
     "name": "Occupational Safety, Health and Environment Management",
     "source": "Department of Energy Science and Engineering · KUET",
     "year": "2024",
     "detail": "Training"
   },
   {
+    "category": "Training",
     "name": "Environment Policy, Green Education, Leadership & Communication",
     "source": "Shishu Ullash Organization / International Global Youth Platform",
     "year": "2025",
     "detail": "Training"
   },
   {
-    "name": "Industrial visits",
-    "source": " HAMKO and Abdullah Battery Company Limited",
-    "year": "2024",
-    "detail": "Site Visit"
+    "category": "Industrial Visits",
+    "name": "Atomic Energy Research Establishment (AERE)",
+    "source": "Savar, Bangladesh",
+    "detail": "Industrial visit"
   },
   {
+    "category": "Industrial Visits",
+    "name": "HAMKO Company and Abdullah Battery Company Limited",
+    "source": "Industrial visits",
+    "year": "2024",
+    "detail": "Site visits"
+  },
+  {
+    "category": "Industrial Attachment",
     "name": "Industrial Attachment · 7 days",
-    "source": "Khulna 225 MW Combined Cycle Power Plant · NWPGCL",
+    "source": "Khulna 225 MW Combined Cycle Power Plant · North-West Power Generation Company Limited (NWPGCL)",
     "year": "2024",
     "detail": "Industrial attachment",
     "description": "Industrial exposure to power plant operations, power generation equipment and associated engineering systems."
