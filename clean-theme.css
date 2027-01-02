@@ -250,3 +250,41 @@ body[data-section="training"] .training-category:last-child{margin-bottom:0;}
 body[data-section="training"] .training-category-heading{margin:0 0 22px;padding:0 0 13px;border-bottom:1px solid rgba(255,255,255,.28);color:#fff;font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.35rem,2.2vw,1.8rem);font-weight:600;line-height:1.25;letter-spacing:-.02em;}
 body[data-section="training"] .training-category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 28px;}
 @media(max-width:720px){body[data-section="training"] .training-category{margin-bottom:42px;}body[data-section="training"] .training-category-grid{grid-template-columns:1fr;gap:25px;}}
+
+
+/* ECA and Training Exposures: stack categories vertically; keep each category's
+   entries in one horizontal, scrollable row. No other pages are affected. */
+body[data-section="experience"] .eca-layout #experience-list,
+body[data-section="training"] .training-layout #training-list{
+  display:block;
+}
+body[data-section="experience"] .eca-category,
+body[data-section="training"] .training-category{
+  display:block;
+  width:100%;
+}
+body[data-section="experience"] .eca-category-grid,
+body[data-section="training"] .training-category-grid{
+  display:grid;
+  grid-auto-flow:column;
+  grid-auto-columns:minmax(0,calc((100% - 28px)/2));
+  grid-template-columns:none;
+  gap:28px;
+  overflow-x:auto;
+  overscroll-behavior-x:contain;
+  scroll-snap-type:x proximity;
+  padding:0 0 12px;
+  scrollbar-width:thin;
+}
+body[data-section="experience"] .eca-category-grid>.exposure-card,
+body[data-section="training"] .training-category-grid>.exposure-card{
+  min-width:0;
+  scroll-snap-align:start;
+}
+@media(max-width:720px){
+  body[data-section="experience"] .eca-category-grid,
+  body[data-section="training"] .training-category-grid{
+    grid-auto-columns:minmax(0,88%);
+    gap:18px;
+  }
+}
