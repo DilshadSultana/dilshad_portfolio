@@ -486,16 +486,72 @@ body[data-section="experience"] .eca-category:nth-of-type(5) .exposure-image-unc
 }
 
 
-/* Beyond Academia — independent personal journal link */
-.beyond-academia-section{padding-block:82px 88px;background:#ecebe5;color:#24362d;}
-.beyond-academia-kicker{margin:0 0 14px;color:#63736b;font:600 .71rem Georgia,'Times New Roman',serif;letter-spacing:.12em;text-transform:uppercase;}
-.beyond-academia-title{margin:0 0 30px;color:#173d32;font:600 clamp(2.8rem,5.2vw,4.7rem)/1.08 Georgia,'Times New Roman',serif;letter-spacing:-.055em;}
-.beyond-academia-image-slot{width:100%;aspect-ratio:16/6;min-height:190px;max-height:330px;border:1px solid #cdd3ca;background:#d9ded6;}
-.beyond-academia-content{max-width:850px;padding-top:25px;}
-.beyond-academia-content h3{margin:0 0 10px;color:#244638;font:600 clamp(1.65rem,3vw,2.25rem)/1.2 Georgia,'Times New Roman',serif;letter-spacing:-.035em;}
-.beyond-academia-content p{max-width:760px;margin:0;color:#485a50;font-size:.94rem;line-height:1.8;}
-.beyond-academia-meta-row{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:25px;padding-top:17px;border-top:1px solid #cbd1c8;}
-.beyond-academia-meta{color:#63736b;font:600 .65rem Georgia,'Times New Roman',serif;letter-spacing:.09em;}
-.beyond-academia-link{display:inline-flex;align-items:center;gap:10px;color:#173d32;font:600 .88rem Georgia,'Times New Roman',serif;transition:color .2s,transform .2s;}
+/* Homepage-wide spacing refinement: retain all content and tighten section rhythm. */
+@media(min-width:781px){
+  body:not([data-section]) .hero-stage{min-height:640px;}
+  body:not([data-section]) .hero-stage-inner{margin-top:17px;min-height:560px;}
+  body:not([data-section]) .hero-portrait-wrap,
+  body:not([data-section]) .hero-content{height:550px;}
+}
+body:not([data-section]) .hero-intro{margin-top:23px;line-height:1.55;}
+body:not([data-section]) .hero-availability{margin-top:17px;}
+body:not([data-section]) .ticker-track{padding-block:12px;}
+body:not([data-section]) .about-section{padding-block:62px 68px;}
+body:not([data-section]) .about-section .about-body{margin-top:25px;}
+body:not([data-section]) .about-section .about-copy{line-height:1.72;}
+body:not([data-section]) .about-section .stats-grid{margin-top:35px;padding-top:20px;}
+body:not([data-section]) .about-section .stat{gap:6px;padding-top:6px;padding-bottom:6px;}
+body:not([data-section]) .contact-section{padding-block:68px 70px;}
+body:not([data-section]) .contact-inner{gap:42px;}
+body:not([data-section]) .contact-inner h2{margin-top:17px;}
+body:not([data-section]) .contact-copy{margin-block:20px;}
+body:not([data-section]) .contact-card{padding:21px;}
+body:not([data-section]) .contact-link-list{margin-top:13px;}
+body:not([data-section]) .contact-link-list a{padding-block:12px;}
+body:not([data-section]) .contact-bottom{margin-top:17px;}
+body:not([data-section]) .site-footer{min-height:68px;}
+
+@media(max-width:780px){
+  body:not([data-section]) .hero-stage{padding-bottom:34px;}
+  body:not([data-section]) .hero-stage-inner{margin-top:16px;}
+  body:not([data-section]) .hero-portrait-wrap{height:320px;margin-top:14px;}
+  body:not([data-section]) .hero-copy-bottom{margin-top:17px;}
+  body:not([data-section]) .hero-intro{margin-top:18px;}
+  body:not([data-section]) .hero-availability{margin-top:14px;}
+  body:not([data-section]) .about-section{padding-block:43px 48px;}
+  body:not([data-section]) .about-section .about-body{margin-top:19px;}
+  body:not([data-section]) .about-section .stats-grid{margin-top:25px;padding-top:16px;}
+  body:not([data-section]) .contact-section{padding-block:48px 50px;}
+  body:not([data-section]) .contact-inner{gap:28px;}
+  body:not([data-section]) .contact-copy{margin-block:16px;}
+  body:not([data-section]) .contact-card{padding:18px;}
+  body:not([data-section]) .site-footer{min-height:58px;}
+}
+@media(max-width:480px){
+  body:not([data-section]) .hero-portrait-wrap{height:335px;}
+  body:not([data-section]) .site-footer{padding-block:17px;}
+}
+
+/* Beyond Academia — compact personal journal link */
+.beyond-academia-section{padding-block:28px 32px;background:#ecebe5;color:#24362d;}
+.beyond-academia-title{margin:0 0 12px;color:#173d32;font:600 clamp(1.65rem,2.7vw,2.15rem)/1.08 Georgia,'Times New Roman',serif;letter-spacing:-.04em;}
+.beyond-academia-image-slot{width:100%;height:108px;min-height:88px;max-height:118px;border:1px solid #cdd3ca;background:#d9ded6;}
+.beyond-academia-content{max-width:none;padding-top:13px;}
+.beyond-academia-content h3{margin:0 0 6px;color:#244638;font:600 clamp(1.2rem,1.8vw,1.5rem)/1.15 Georgia,'Times New Roman',serif;letter-spacing:-.025em;}
+.beyond-academia-description-row{display:flex;align-items:center;justify-content:space-between;gap:24px;}
+.beyond-academia-content p{flex:1;max-width:850px;margin:0;color:#485a50;font-size:.86rem;line-height:1.58;}
+.beyond-academia-link{display:inline-flex;flex:none;align-items:center;gap:8px;color:#173d32;font:600 .84rem Georgia,'Times New Roman',serif;white-space:nowrap;transition:color .2s,transform .2s;}
 .beyond-academia-link:hover{color:#567b4b;transform:translateX(2px);}
-@media(max-width:780px){.beyond-academia-section{padding-block:60px 66px;}.beyond-academia-title{margin-bottom:22px;}.beyond-academia-image-slot{aspect-ratio:4/3;min-height:165px;max-height:260px;}.beyond-academia-content{padding-top:20px;}.beyond-academia-meta-row{align-items:flex-start;flex-direction:column;gap:14px;}}
+@media(max-width:780px){
+  .beyond-academia-section{padding-block:22px 25px;}
+  .beyond-academia-title{margin-bottom:10px;}
+  .beyond-academia-image-slot{height:82px;min-height:72px;max-height:90px;}
+  .beyond-academia-content{padding-top:10px;}
+  .beyond-academia-description-row{align-items:flex-start;gap:14px;}
+  .beyond-academia-content p{font-size:.82rem;line-height:1.5;}
+  .beyond-academia-link{font-size:.8rem;}
+}
+@media(max-width:520px){
+  .beyond-academia-description-row{flex-direction:column;gap:10px;}
+  .beyond-academia-link{align-self:flex-end;}
+}
