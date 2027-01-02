@@ -484,3 +484,18 @@ body[data-section="experience"] .eca-category:nth-of-type(5) .exposure-image-unc
     height:160px;
   }
 }
+
+
+/* Beyond Academia — independent personal journal link */
+.beyond-academia-section{padding-block:82px 88px;background:#ecebe5;color:#24362d;}
+.beyond-academia-kicker{margin:0 0 14px;color:#63736b;font:600 .71rem Georgia,'Times New Roman',serif;letter-spacing:.12em;text-transform:uppercase;}
+.beyond-academia-title{margin:0 0 30px;color:#173d32;font:600 clamp(2.8rem,5.2vw,4.7rem)/1.08 Georgia,'Times New Roman',serif;letter-spacing:-.055em;}
+.beyond-academia-image-slot{width:100%;aspect-ratio:16/6;min-height:190px;max-height:330px;border:1px solid #cdd3ca;background:#d9ded6;}
+.beyond-academia-content{max-width:850px;padding-top:25px;}
+.beyond-academia-content h3{margin:0 0 10px;color:#244638;font:600 clamp(1.65rem,3vw,2.25rem)/1.2 Georgia,'Times New Roman',serif;letter-spacing:-.035em;}
+.beyond-academia-content p{max-width:760px;margin:0;color:#485a50;font-size:.94rem;line-height:1.8;}
+.beyond-academia-meta-row{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:25px;padding-top:17px;border-top:1px solid #cbd1c8;}
+.beyond-academia-meta{color:#63736b;font:600 .65rem Georgia,'Times New Roman',serif;letter-spacing:.09em;}
+.beyond-academia-link{display:inline-flex;align-items:center;gap:10px;color:#173d32;font:600 .88rem Georgia,'Times New Roman',serif;transition:color .2s,transform .2s;}
+.beyond-academia-link:hover{color:#567b4b;transform:translateX(2px);}
+@media(max-width:780px){.beyond-academia-section{padding-block:60px 66px;}.beyond-academia-title{margin-bottom:22px;}.beyond-academia-image-slot{aspect-ratio:4/3;min-height:165px;max-height:260px;}.beyond-academia-content{padding-top:20px;}.beyond-academia-meta-row{align-items:flex-start;flex-direction:column;gap:14px;}}
