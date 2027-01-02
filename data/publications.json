@@ -1,17 +1,16 @@
 [
   {
     "type": "Conference paper",
-    "status": "Accepted for presentation",
+    "status": "Accepted and Presented",
     "title": "Production and Characterization of Biodiesel from Blended Simmondsia chinensis and Sesbania cannabina Oils",
-    "note": "Accepted for presentation at ICMIEE 2026. Acceptance does not imply publication in conference proceedings.",
+    "note": "Accepted for presentation at ICMIEE 2026.",
     "year": "2026"
   },
   {
     "type": "Conference paper",
     "status": "Accepted for presentation",
     "title": "Construction and Performance Evaluation of Solar-Powered Portable Power",
-    "note": "Accepted for presentation at ICMIEE 2026. Acceptance does not imply publication in conference proceedings.",
-    "year": "2026"
+    "note": "Accepted for presentation at ICMIEE 2026."
   },
   {
     "type": "Conference abstract",
@@ -21,10 +20,15 @@
     "year": "2027"
   },
   {
-    "type": "Journal manuscripts",
+    "type": "Journal Paper",
+    "status": "Submitted",
+    "title": "Biodiesel Production from Castor Oil and Castor Mahogany Oil Blends Using KOH and NaOH: A Study of Yield and Fuel Properties",
+    "year": "December,2026"
+  }
+   {
+    "type": "Journal Manuscript",
     "status": "In preparation",
-    "title": "Two journal manuscripts in preparation",
-    "note": "Titles and target journals are not listed because the manuscripts are not yet submitted.",
+    "title": "Solar-Thermal Hydrogen Production: A Critical Review of Thermochemical Pathways, High-Temperature Materials, Reactor Design, Thermal Storage, and Scale-Up Challenges",
     "year": "Ongoing"
   }
 ]
