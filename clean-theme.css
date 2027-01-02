@@ -451,8 +451,36 @@ body[data-section="experience"] .eca-category:nth-of-type(6) .exposure-image-unc
   display:block;width:100%;height:auto;max-height:none;object-fit:contain;
 }
 
-/* Slightly enlarge the first NDF debate-festival photograph so its banner
-   is easier to notice, while leaving the second image unchanged. */
-body[data-section="experience"] .eca-category:nth-of-type(3) .exposure-image-gallery img:first-child{
-  transform:scale(1.08);transform-origin:center center;
+
+
+/* Keep the paired Debate and Sports photographs compact, side by side,
+   and fully visible without cropping or space between the images. */
+body[data-section="experience"] .eca-category:nth-of-type(3) .exposure-image-uncropped,
+body[data-section="experience"] .eca-category:nth-of-type(5) .exposure-image-uncropped{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0;
+  width:100%;
+  height:auto;
+  aspect-ratio:auto;
+  overflow:visible;
+  border:0;
+  background:transparent;
+}
+body[data-section="experience"] .eca-category:nth-of-type(3) .exposure-image-uncropped img,
+body[data-section="experience"] .eca-category:nth-of-type(5) .exposure-image-uncropped img{
+  display:block;
+  width:100%;
+  height:190px;
+  min-width:0;
+  min-height:0;
+  object-fit:contain;
+  transform:none;
+  background:transparent;
+}
+@media(max-width:720px){
+  body[data-section="experience"] .eca-category:nth-of-type(3) .exposure-image-uncropped img,
+  body[data-section="experience"] .eca-category:nth-of-type(5) .exposure-image-uncropped img{
+    height:160px;
+  }
 }
