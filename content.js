@@ -21,7 +21,7 @@ window.PORTFOLIO_DATA = {
   "previousPortfolio": "https://sites.google.com/stud.kuet.ac.bd/dilshadacademicportfolio/home",
   "availability": "Interested in fully funded graduate research opportunities · 2027",
   "heroAvailability": "Interested in MSc Opportunities · 2027",
-  "aboutLead": "An engineering foundation, a research mindset, and a direction toward renewable integration.",
+  "aboutLead": "",
   "about": [
     "My next academic goal is to deepen my expertise in power systems, energy storage and renewable energy integration. I am interested in graduate research that connects rigorous analysis with practical energy-sector challenges."
   ],
