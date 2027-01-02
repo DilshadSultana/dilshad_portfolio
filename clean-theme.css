@@ -414,3 +414,23 @@ body[data-section="experience"] .exposure-image-gallery img{
   body[data-section="experience"] .exposure-image,
   body[data-section="training"] .exposure-image{aspect-ratio:1.75/1;}
 }
+
+
+/* ECA professional and academic engagement: each original event image is
+   presented independently, preserving its full image without cropping. */
+body[data-section="experience"] .eca-category:nth-of-type(4) .exposure-image-uncropped{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:auto;
+  overflow:visible;
+  border:0;
+  background:transparent;
+}
+body[data-section="experience"] .eca-category:nth-of-type(4) .exposure-image-uncropped img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+}
